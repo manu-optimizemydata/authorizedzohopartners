@@ -149,6 +149,22 @@ app.get('/website-development', (req, res) => {
   res.sendFile(path.join(__dirname, 'website-development.html'));
 });
 
+app.get('/blog', (req, res) => {
+  res.sendFile(path.join(__dirname, 'blog.html'));
+});
+
+app.get('/blog/zoho-books-for-textile-businesses', (req, res) => {
+  res.sendFile(path.join(__dirname, 'blog', 'zoho-books-for-textile-businesses.html'));
+});
+
+app.get('/blog.html', (req, res) => {
+  res.redirect(301, '/blog');
+});
+
+app.get('/blog/zoho-books-for-textile-businesses.html', (req, res) => {
+  res.redirect(301, '/blog/zoho-books-for-textile-businesses');
+});
+
 app.get(['/mockups', '/mockups/'], (req, res) => {
   res.redirect(301, '/website-development/mockups');
 });

@@ -9,6 +9,8 @@ Optimize My Data works with businesses across multiple industries, including EPC
 - [Home](https://www.optimizemydata.com/): Overview of services, industries served, and Zoho product coverage (CRM, Books, Inventory, One).
 - [Zoho ERP for Manufacturing](https://www.optimizemydata.com/zoho-erp): Zoho-based ERP implementation for manufacturing and multi-plant businesses.
 - [Paid Consultation](https://www.optimizemydata.com/consultation): Structured, paid (₹1,250 plus taxes) Zoho consultation and requirement-capture session.
+- [Blog](https://www.optimizemydata.com/blog): Articles on Zoho for operating businesses.
+  - [Zoho Books for textile businesses](https://www.optimizemydata.com/blog/zoho-books-for-textile-businesses): Stock, supplier costs, job work, and a cotton flow from kapas to invoice.
 - [Case Studies](https://www.optimizemydata.com/case-study): Index of illustrative Zoho implementation case studies by industry.
   - [EPC / Solar](https://www.optimizemydata.com/case-study/epc/solar)
   - [Travel & Tourism / Luxury Travel](https://www.optimizemydata.com/case-study/travel-tourism/luxury-travel)
