@@ -594,8 +594,9 @@ h2.display {
 
 @media (max-width: 640px) {
   .wrap, .header-inner { width: calc(100% - 24px); }
-  .mock-bar { font-size: 11px; }
-  .mock-bar nav a:nth-child(n+3) { display: none; }
+  .mock-bar { font-size: 12px; }
+  .mock-bar nav { flex: 1 1 100%; }
+  .form-card input, .form-card textarea, .form-card select { font-size: 16px; }
   .hero { min-height: 520px; }
   .hero-copy { padding-bottom: 88px; }
 }

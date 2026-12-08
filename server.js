@@ -203,6 +203,9 @@ app.use(express.static(path.join(__dirname), {
       res.setHeader('Cache-Control', 'no-cache');
     } else {
       res.setHeader('Cache-Control', 'public, max-age=3600, must-revalidate');
+      // Cloudflare is currently not storing these files (cf-cache-status: DYNAMIC),
+      // so visitors far from the Render origin wait on every CSS, JS, and image.
+      res.setHeader('Cloudflare-CDN-Cache-Control', 'public, max-age=3600');
     }
   }
 }));

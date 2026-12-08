@@ -518,14 +518,33 @@ h2 .accent, h1 .accent { color: var(--mint); }
   background: #f4f6fb;
   color: #111827;
 }
-.chooser.hub h1 { max-width: 22ch; }
+.chooser.hub h1 { max-width: 16ch; }
 .chooser-grid.two { grid-template-columns: repeat(2, 1fr); max-width: 880px; }
+.chooser-grid.lobs { grid-template-columns: repeat(3, 1fr); }
 .thumb-textile { background-image: url("images/indian-saree-magenta.jpg"); background-size: cover; background-position: center; }
 .thumb-mfg { background-image: url("manufacturing/images/veltron-laser-cut.jpg"); background-size: cover; background-position: center; }
+.thumb-health {
+  background: linear-gradient(90deg, #034ea1 0%, #00b7ac 100%);
+}
+.thumb-edu {
+  background:
+    linear-gradient(180deg, transparent 68%, #c4a46a 68% 74%, transparent 74%),
+    linear-gradient(165deg, #0c2340 0 72%, #f7f3ea 72%);
+}
 .thumb-retail {
   background-image: url("retail/images/canto-hero.png");
   background-size: cover;
   background-position: center;
+}
+.thumb-pro {
+  background:
+    linear-gradient(#1c1917, #1c1917) 18% 42% / 36% 2px no-repeat,
+    linear-gradient(180deg, #fafaf9 0 46%, #1c1917 46%);
+}
+.thumb-ngo {
+  background:
+    radial-gradient(circle at 28% 42%, #fde68a 0 14%, transparent 15%),
+    linear-gradient(155deg, #14532d 0%, #166534 52%, #fefce8 52%);
 }
 .preview {
   border: 1px solid var(--line);
@@ -601,7 +620,7 @@ h2 .accent, h1 .accent { color: var(--mint); }
 }
 
 @media (max-width: 1024px) {
-  .metrics, .cards-4, .products, .process, .chooser-grid { grid-template-columns: repeat(2, 1fr); }
+  .metrics, .cards-4, .products, .process, .chooser-grid, .chooser-grid.lobs { grid-template-columns: repeat(2, 1fr); }
   .split, .why-grid, .theme-studio .hero-layout, .footer-grid, .notes { grid-template-columns: 1fr; }
   .header-inner { position: relative; gap: 12px; width: calc(100% - 24px); }
   .header-actions { display: none; }
@@ -630,8 +649,10 @@ h2 .accent, h1 .accent { color: var(--mint); }
   body.nav-open .nav-backdrop { display: block; }
   .hero-visual { display: none; }
   .metric:nth-child(2n) { border-right: none; }
-  .mock-bar { flex-wrap: wrap; padding: 8px 12px; align-items: flex-start; }
+  .mock-bar { position: static; flex-wrap: wrap; padding: 8px 12px; align-items: flex-start; }
   .mock-bar nav { flex: 1 1 100%; gap: 8px 12px; }
+  .site-header { top: 0; height: auto; min-height: var(--header-h); }
+  .form-card input, .form-card textarea, .form-card select { font-size: 16px; }
 }
 @media (max-width: 640px) {
   .metrics, .cards-4, .cards-3, .products, .process, .chooser-grid, .chooser-grid.two { grid-template-columns: 1fr; }
@@ -644,5 +665,6 @@ h2 .accent, h1 .accent { color: var(--mint); }
   .btn { white-space: normal; text-align: center; }
   .logo-row { flex-wrap: wrap; white-space: normal; justify-content: center; gap: 12px 20px; font-size: 13px; }
   .chooser h1, .chooser.hub h1, .cta-band h2 { max-width: none; }
+  .chooser-grid.lobs { grid-template-columns: 1fr; }
   .section { padding: 56px 0; }
 }

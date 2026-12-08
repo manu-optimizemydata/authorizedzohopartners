@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAVERI &amp; Co. · Professional services mockup</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+  <link rel="stylesheet" href="pro.css?v=mobile1">
+</head>
+<body>
+  <div class="mock-bar">
+    <strong>MOCKUP · Professional services</strong>
+    <nav>
+      <a href="../">All categories</a>
+      <a href="#practices">Practices</a>
+      <a href="#work">How we work</a>
+      <a href="#brief">Brief</a>
+    </nav>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Kaveri &amp; Co.</a>
+      <nav class="nav">
+        <a href="#practices">Practices</a>
+        <a href="#work">How we work</a>
+        <a href="#brief">Brief</a>
+        <a class="btn" href="#brief">Start a brief</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Chartered accountants · Bengaluru</p>
+      <div class="rule"></div>
+      <h1>Advice for owners who are done guessing.</h1>
+      <p class="lead">KAVERI &amp; Co. is a fictional firm for this mockup. Audit, tax, and a retained finance desk for mid-market companies — written the way a partner would say it in a first meeting.</p>
+      <a class="btn" href="#brief">Start a brief</a>
+    </div>
+  </section>
+
+  <section id="practices">
+    <div class="wrap practices">
+      <article class="practice"><span>01</span><h2>Audit</h2><p>Statutory audit for companies that have outgrown a compliance-only filing.</p></article>
+      <article class="practice"><span>02</span><h2>Tax</h2><p>Direct and indirect tax, with a calendar the finance team can actually run.</p></article>
+      <article class="practice"><span>03</span><h2>CFO office</h2><p>Monthly close, board numbers, and a person who stays after the audit letter.</p></article>
+      <article class="practice"><span>04</span><h2>Transactions</h2><p>Buy-side and sell-side support when a deal is real, not a rumour.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <h2>Three steps, then a retainer or a close.</h2>
+      <div class="ways">
+        <article class="way"><h3>Listen</h3><p>A short brief: entity, year-end, and the decision you need made.</p></article>
+        <article class="way"><h3>Scope</h3><p>We reply with who does the work, what it costs, and what we will not take.</p></article>
+        <article class="way"><h3>Stay</h3><p>Audit ends. The CFO desk can continue month to month.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="brief" id="brief">
+    <div class="wrap brief-grid">
+      <div>
+        <h2>Tell us the company.</h2>
+        <p class="lead">This form is mockup-only. It does not send a brief or open a file.</p>
+      </div>
+      <form>
+        <label>Company<input name="company" required></label>
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Practice
+          <select name="practice" required>
+            <option value="">Choose</option>
+            <option>Audit</option>
+            <option>Tax</option>
+            <option>CFO office</option>
+            <option>Transactions</option>
+          </select>
+        </label>
+        <label>What you need<textarea name="note" rows="4"></textarea></label>
+        <button class="btn" type="submit">Send brief</button>
+        <p class="sent" data-sent hidden>Noted on this page only. Nothing was sent.</p>
+        <p class="fine">Mockup form. No engagement is opened.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot">
+      <span>KAVERI &amp; Co. · fictional professional-services mockup</span>
+      <a href="../">Back to all lines of business</a>
+    </div>
+  </footer>
+  <script src="../lob.js"></script>
+</body>
+</html>

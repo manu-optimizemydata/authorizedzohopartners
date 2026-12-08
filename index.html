@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=clients8">
+  <link rel="stylesheet" href="styles.css?v=clients9">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -226,13 +226,13 @@
             <img src="assets/logo.png" alt="Optimize My Data Logo" class="hero__logo-img">
             <img src="assets/zoho-authorized-partner.png" alt="Zoho Authorized Partner" class="hero__partner-badge">
           </div>
-          <p class="hero__tagline hide-mobile">Data is everything</p>
           <h2 class="hero-form__title">Get in Touch</h2>
           <p class="hero-form__subtitle hide-mobile">Speak with a Zoho expert today</p>
           <form class="hero-form" id="heroForm" novalidate>
             <input type="hidden" id="zc_gad" name="zc_gad" value="">
             <div class="form-feedback" id="formFeedback" role="alert" aria-live="polite" hidden></div>
             <div class="form-fields" id="formFields">
+            <div class="form-field-row">
             <div class="form-field">
               <label for="name" class="form-label">Name <span class="form-required">*</span></label>
               <input type="text" id="name" name="name" class="form-input" placeholder="Your full name" required autocomplete="name">
@@ -241,6 +241,8 @@
               <label for="company" class="form-label">Company</label>
               <input type="text" id="company" name="company" class="form-input" placeholder="Your company name" autocomplete="organization">
             </div>
+            </div>
+            <div class="form-field-row">
             <div class="form-field">
               <label for="email" class="form-label">Email <span class="form-required">*</span></label>
               <input type="email" id="email" name="email" class="form-input" placeholder="you@company.com" required autocomplete="email">
@@ -249,12 +251,12 @@
               <label for="phone" class="form-label">Phone <span class="form-required">*</span></label>
               <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 98765 43210" required autocomplete="tel">
             </div>
+            </div>
             <div class="form-field">
               <label for="message" class="form-label">Message</label>
-              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell us about your business needs..." rows="4"></textarea>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell us about your business needs..." rows="2"></textarea>
             </div>
             <button type="submit" class="btn btn--primary btn--full" id="formSubmitBtn">Submit Enquiry</button>
-            <p class="form-note"><span class="form-required">*</span> Required fields</p>
             </div>
           </form>
         </div>
@@ -566,7 +568,7 @@
               <li>Customer Support</li>
               <li>Business Intelligence</li>
             </ul>
-            <p class="service-card__desc service-card__desc--emphasis">Our consultants help organizations design a connected ecosystem that eliminates silos and improves operational efficiency.</p>
+            <p class="service-card__ideal">Our consultants help organizations design a connected ecosystem that eliminates silos and improves operational efficiency.</p>
           </div>
           <button type="button" class="service-card__toggle mobile-only" aria-expanded="false">View details</button>
         </article>
@@ -580,12 +582,12 @@
     <div class="container">
       <div class="section__header section__header--center">
         <h2 class="section__title">Website Development</h2>
-        <p class="section__lead">Clickable mockups for sign-off, then a production website. Current review: textile, manufacturing and services, healthcare, education, retail, and real estate.</p>
+        <p class="section__lead">Clickable mockups for sign-off, then a production website. Current review covers textile, manufacturing, healthcare, education, retail, real estate, professional services, and non-profit.</p>
       </div>
       <div class="case-study-teaser case-study-teaser--plain">
         <div>
           <h3 class="why-us__subtitle" style="color:var(--dark);">Mockups</h3>
-          <p class="section__lead" style="margin-bottom:20px;">Six categories: Textile (KORA), Manufacturing and services (VELTRON), Healthcare (AAROH), Education (PRAGATI), Retail (CANTO), and Real estate (NILAYA). They pick a category, then a direction. We build the winner.</p>
+          <p class="section__lead" style="margin-bottom:20px;">Eight lines of business, one URL. Textile and manufacturing are full sites. Healthcare, education, retail, real estate, professional services, and non-profit are homepage directions. The client picks a line, then we build it.</p>
           <div class="btn-group">
             <a href="website-development/mockups" class="btn btn--primary">Open mockups</a>
             <a href="website-development" class="btn btn--secondary">Website development page</a>
@@ -1003,6 +1005,6 @@
   <noscript>
   <img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=10529313&fmt=gif" />
   </noscript>
-  <script type="text/javascript" src="https://crm.zoho.in/crm/javascript/zcga.js"></script>
+  <script type="text/javascript" src="https://crm.zoho.in/crm/javascript/zcga.js" defer></script>
 </body>
 </html>
