@@ -141,6 +141,10 @@ app.get('/consultation', (req, res) => {
   res.sendFile(path.join(__dirname, 'consultation.html'));
 });
 
+app.get('/privacy', (req, res) => {
+  res.sendFile(path.join(__dirname, 'privacy.html'));
+});
+
 app.get('/zoho-erp', (req, res) => {
   res.sendFile(path.join(__dirname, 'zoho-erp.html'));
 });
@@ -216,7 +220,7 @@ const cleanUrlRedirects = {
   '/zoho-one.html': '/zoho-one',
   '/consultation.html': '/consultation',
   '/website-development.html': '/website-development',
-  '/privacy': '/privacy.html',
+  '/privacy.html': '/privacy',
   '/industries/manufacturing.html': '/industries/manufacturing',
   '/industries/healthcare.html': '/industries/healthcare',
   '/industries/retail.html': '/industries/retail',
