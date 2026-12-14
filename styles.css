@@ -45,6 +45,7 @@
 .clients__list a{display:flex;align-items:center;justify-content:center;min-height:48px;min-width:0;padding:0 4px}
 .clients__list img{height:42px;width:auto;max-width:160px;object-fit:contain;flex-shrink:0;opacity:1;transition:opacity var(--transition)}
 .clients__list img.clients__mark{height:56px;max-width:72px}
+.clients__list img.clients__stack{height:64px;max-width:110px}
 .clients__list a:focus-visible img{opacity:1}
 @media (hover:hover) and (pointer:fine){
   .clients__marquee:hover .clients__track{animation-play-state:paused}
@@ -59,12 +60,14 @@
   .clients__list a{min-height:44px}
   .clients__list img{height:32px;max-width:120px}
   .clients__list img.clients__mark{height:40px;max-width:52px}
+  .clients__list img.clients__stack{height:48px;max-width:84px}
   .clients__track{animation-duration:32s}
 }
 @media (max-width:480px){
   .clients__list{gap:22px;padding:0 12px}
   .clients__list img{height:28px;max-width:108px}
   .clients__list img.clients__mark{height:36px;max-width:46px}
+  .clients__list img.clients__stack{height:42px;max-width:72px}
 }
 .nav__more{position:relative;display:flex;align-items:center}
 .nav__more-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 10px;font-family:var(--font-sans);font-size:13px;font-weight:500;color:var(--grey);background:none;border:0;border-radius:var(--radius);cursor:pointer;white-space:nowrap}
