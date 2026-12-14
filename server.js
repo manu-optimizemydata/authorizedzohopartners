@@ -145,6 +145,18 @@ app.get('/zoho-erp', (req, res) => {
   res.sendFile(path.join(__dirname, 'zoho-erp.html'));
 });
 
+app.get('/zoho-crm', (req, res) => {
+  res.sendFile(path.join(__dirname, 'zoho-crm.html'));
+});
+
+app.get('/zoho-books', (req, res) => {
+  res.sendFile(path.join(__dirname, 'zoho-books.html'));
+});
+
+app.get('/zoho-consulting-bangalore', (req, res) => {
+  res.sendFile(path.join(__dirname, 'zoho-consulting-bangalore.html'));
+});
+
 app.get('/website-development', (req, res) => {
   res.sendFile(path.join(__dirname, 'website-development.html'));
 });
@@ -163,6 +175,22 @@ app.get('/blog.html', (req, res) => {
 
 app.get('/blog/zoho-books-for-textile-businesses.html', (req, res) => {
   res.redirect(301, '/blog/zoho-books-for-textile-businesses');
+});
+
+const cleanUrlRedirects = {
+  '/index.html': '/',
+  '/zoho-erp.html': '/zoho-erp',
+  '/zoho-crm.html': '/zoho-crm',
+  '/zoho-books.html': '/zoho-books',
+  '/consultation.html': '/consultation',
+  '/website-development.html': '/website-development',
+  '/privacy': '/privacy.html',
+};
+
+Object.entries(cleanUrlRedirects).forEach(([from, to]) => {
+  app.get(from, (req, res) => {
+    res.redirect(301, to);
+  });
 });
 
 app.get(['/mockups', '/mockups/'], (req, res) => {
