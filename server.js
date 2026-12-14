@@ -250,6 +250,34 @@ app.use('/website-development/mockups', express.static(path.join(__dirname, 'moc
   },
 }));
 
+// Legacy URLs from the previous WordPress-era site. Google Search Console still lists these as
+// 404s (or as URLs that redirect badly), so send each to its closest live page with a permanent
+// redirect. Express routing is non-strict, so '/contact' also matches '/contact/'.
+const legacyRedirects = {
+  '/home': '/',
+  '/about-us': '/',
+  '/contact': '/consultation',
+  '/contact-us': '/consultation',
+  '/testimonial': '/case-study',
+  '/brookesmanagement': '/case-study',
+  '/appdevelopment': '/website-development',
+  '/services/website-development': '/website-development',
+  '/services/cloud-services': '/',
+  '/zoho-consulting-bangalore.html': '/zoho-consulting-bangalore',
+};
+
+Object.entries(legacyRedirects).forEach(([from, to]) => {
+  app.get(from, (req, res) => {
+    res.redirect(301, to);
+  });
+});
+
+// Digital marketing is not a service page on the current site, so there is no equivalent page to
+// redirect to. 410 Gone tells Google to drop these faster than a 404 and avoids soft-404s.
+app.get(['/digital-marketing', '/services/digital-marketing', '/project-category/digital-marketing'], (req, res) => {
+  res.status(410).type('text/plain').send('This page has been removed.');
+});
+
 app.get('/payment', (req, res) => {
   res.redirect(301, '/consultation');
 });
