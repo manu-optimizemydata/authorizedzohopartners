@@ -43,12 +43,12 @@
 .clients__list{display:flex;flex-wrap:nowrap;align-items:center;gap:64px;list-style:none;margin:0;padding:0 32px;flex-shrink:0}
 .clients__list li{flex:0 0 auto}
 .clients__list a{display:flex;align-items:center;justify-content:center;min-height:48px;min-width:0;padding:0 4px}
-.clients__list img{height:42px;width:auto;max-width:160px;object-fit:contain;flex-shrink:0;filter:grayscale(1) contrast(1.15);opacity:.85;transition:filter var(--transition),opacity var(--transition)}
+.clients__list img{height:42px;width:auto;max-width:160px;object-fit:contain;flex-shrink:0;opacity:1;transition:opacity var(--transition)}
 .clients__list img.clients__mark{height:56px;max-width:72px}
-.clients__list a:focus-visible img{filter:grayscale(0);opacity:1}
+.clients__list a:focus-visible img{opacity:1}
 @media (hover:hover) and (pointer:fine){
   .clients__marquee:hover .clients__track{animation-play-state:paused}
-  .clients__list a:hover img{filter:grayscale(0);opacity:1}
+  .clients__list a:hover img{opacity:1}
 }
 @keyframes clients-scroll{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 @media (max-width:768px){
