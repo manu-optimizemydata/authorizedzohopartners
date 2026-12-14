@@ -115,3 +115,5 @@
   .hero-form .form-field:has(.form-textarea){flex:none}
   .hero-form .form-textarea{flex:none;min-height:56px}
 }
+.industry-card__title a{color:inherit;text-decoration:none}
+.industry-card__title a:hover{color:var(--green)}

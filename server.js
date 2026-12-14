@@ -157,6 +157,20 @@ app.get('/zoho-consulting-bangalore', (req, res) => {
   res.sendFile(path.join(__dirname, 'zoho-consulting-bangalore.html'));
 });
 
+app.get('/zoho-inventory', (req, res) => {
+  res.sendFile(path.join(__dirname, 'zoho-inventory.html'));
+});
+
+app.get('/zoho-one', (req, res) => {
+  res.sendFile(path.join(__dirname, 'zoho-one.html'));
+});
+
+['manufacturing', 'healthcare', 'retail', 'education', 'professional-services', 'nonprofit'].forEach((slug) => {
+  app.get('/industries/' + slug, (req, res) => {
+    res.sendFile(path.join(__dirname, 'industries', slug + '.html'));
+  });
+});
+
 app.get('/website-development', (req, res) => {
   res.sendFile(path.join(__dirname, 'website-development.html'));
 });
@@ -169,6 +183,14 @@ app.get('/blog/zoho-books-for-textile-businesses', (req, res) => {
   res.sendFile(path.join(__dirname, 'blog', 'zoho-books-for-textile-businesses.html'));
 });
 
+app.get('/blog/tally-to-zoho-books', (req, res) => {
+  res.sendFile(path.join(__dirname, 'blog', 'tally-to-zoho-books.html'));
+});
+
+app.get('/blog/outgrown-excel-or-tally', (req, res) => {
+  res.sendFile(path.join(__dirname, 'blog', 'outgrown-excel-or-tally.html'));
+});
+
 app.get('/blog.html', (req, res) => {
   res.redirect(301, '/blog');
 });
@@ -177,14 +199,30 @@ app.get('/blog/zoho-books-for-textile-businesses.html', (req, res) => {
   res.redirect(301, '/blog/zoho-books-for-textile-businesses');
 });
 
+app.get('/blog/tally-to-zoho-books.html', (req, res) => {
+  res.redirect(301, '/blog/tally-to-zoho-books');
+});
+
+app.get('/blog/outgrown-excel-or-tally.html', (req, res) => {
+  res.redirect(301, '/blog/outgrown-excel-or-tally');
+});
+
 const cleanUrlRedirects = {
   '/index.html': '/',
   '/zoho-erp.html': '/zoho-erp',
   '/zoho-crm.html': '/zoho-crm',
   '/zoho-books.html': '/zoho-books',
+  '/zoho-inventory.html': '/zoho-inventory',
+  '/zoho-one.html': '/zoho-one',
   '/consultation.html': '/consultation',
   '/website-development.html': '/website-development',
   '/privacy': '/privacy.html',
+  '/industries/manufacturing.html': '/industries/manufacturing',
+  '/industries/healthcare.html': '/industries/healthcare',
+  '/industries/retail.html': '/industries/retail',
+  '/industries/education.html': '/industries/education',
+  '/industries/professional-services.html': '/industries/professional-services',
+  '/industries/nonprofit.html': '/industries/nonprofit',
 };
 
 Object.entries(cleanUrlRedirects).forEach(([from, to]) => {
