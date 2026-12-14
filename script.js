@@ -21,6 +21,15 @@
     }
   }
 
+  const navMore = document.querySelector('.nav__more');
+  const navMoreBtn = document.getElementById('navMoreBtn');
+
+  function closeMore() {
+    if (!navMore || !navMoreBtn) return;
+    navMore.classList.remove('is-open');
+    navMoreBtn.setAttribute('aria-expanded', 'false');
+  }
+
   function closeNav() {
     if (!navToggle || !nav) return;
     navToggle.classList.remove('active');
@@ -28,6 +37,7 @@
     navToggle.setAttribute('aria-expanded', 'false');
     document.body.classList.remove('nav-open');
     document.body.style.overflow = '';
+    closeMore();
   }
 
   // Header scroll effect
@@ -66,6 +76,20 @@
   navLinks.forEach(function (link) {
     link.addEventListener('click', closeNav);
   });
+
+  if (navMore && navMoreBtn) {
+    navMoreBtn.addEventListener('click', function (event) {
+      event.stopPropagation();
+      const isOpen = navMore.classList.toggle('is-open');
+      navMoreBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+    document.addEventListener('click', function (event) {
+      if (!navMore.contains(event.target)) closeMore();
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') closeMore();
+    });
+  }
 
   // Scroll CTA buttons to hero enquiry form
   const formScrollLinks = document.querySelectorAll('.js-scroll-to-form');
@@ -202,6 +226,10 @@
             link.classList.add('nav__link--active');
           }
         });
+        if (navMoreBtn) {
+          const current = navMore && navMore.querySelector('.nav__link--active');
+          navMoreBtn.classList.toggle('nav__link--active', Boolean(current));
+        }
       }
     });
   }

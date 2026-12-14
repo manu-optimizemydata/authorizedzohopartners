@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=clients11">
+  <link rel="stylesheet" href="styles.css?v=navmenu1">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -215,17 +215,22 @@
       </a>
       <nav class="nav" id="nav" aria-label="Main navigation">
         <ul class="nav__list">
-          <li class="nav__item nav__item--desktop"><a href="#hero" class="nav__link">Home</a></li>
-          <li class="nav__item nav__item--desktop"><a href="#problems" class="nav__link">Problems</a></li>
-          <li class="nav__item nav__item--desktop"><a href="#why-zoho" class="nav__link">Why Zoho</a></li>
+          <li class="nav__item"><a href="#hero" class="nav__link">Home</a></li>
           <li class="nav__item"><a href="#services" class="nav__link">Services</a></li>
-          <li class="nav__item nav__item--desktop"><a href="#industries" class="nav__link">Industries</a></li>
-          <li class="nav__item nav__item--desktop"><a href="#why-us" class="nav__link">About</a></li>
-          <li class="nav__item nav__item--desktop"><a href="#framework" class="nav__link">Process</a></li>
-          <li class="nav__item"><a href="case-study" class="nav__link">Case Study</a></li>
+          <li class="nav__item"><a href="#why-us" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="#industries" class="nav__link">Industries</a></li>
           <li class="nav__item"><a href="/blog" class="nav__link">Blog</a></li>
-          <li class="nav__item"><a href="website-development" class="nav__link">Website Development</a></li>
-          <li class="nav__item nav__item--desktop"><a href="#faq" class="nav__link">FAQ</a></li>
+          <li class="nav__more">
+            <button type="button" class="nav__more-btn" id="navMoreBtn" aria-expanded="false" aria-controls="navMore" aria-haspopup="true">Menu</button>
+            <ul class="nav__more-list" id="navMore">
+              <li class="nav__item"><a href="#problems" class="nav__link">Problems</a></li>
+              <li class="nav__item"><a href="#why-zoho" class="nav__link">Why Zoho</a></li>
+              <li class="nav__item"><a href="#framework" class="nav__link">Process</a></li>
+              <li class="nav__item"><a href="case-study" class="nav__link">Case Study</a></li>
+              <li class="nav__item"><a href="website-development" class="nav__link">Website Development</a></li>
+              <li class="nav__item"><a href="#faq" class="nav__link">FAQ</a></li>
+            </ul>
+          </li>
           <li class="nav__item nav__item--mobile"><a href="#enquiry-form" class="nav__link js-scroll-to-form">Contact</a></li>
         </ul>
         <div class="nav__actions">
@@ -1034,7 +1039,7 @@
     <a href="#enquiry-form" class="btn btn--primary btn--full js-scroll-to-form">Book Free Consultation</a>
   </aside>
 
-  <script src="script.js?v=navfix2"></script>
+  <script src="script.js?v=navmenu1"></script>
   <script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script>
   <script id="zsiqscript" src="https://salesiq.zohopublic.in/widget?wc=siq9bad9190413246cd2c00f8a65d6bdd2efb484ee77a8b1c061d8510ab623bc81e" defer></script>
   <!-- Google Analytics (GA4) -->

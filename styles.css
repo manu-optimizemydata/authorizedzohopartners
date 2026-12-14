@@ -66,6 +66,18 @@
   .clients__list img{height:28px;max-width:108px}
   .clients__list img.clients__mark{height:36px;max-width:46px}
 }
+.nav__more{position:relative;display:flex;align-items:center}
+.nav__more-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 10px;font-family:var(--font-sans);font-size:13px;font-weight:500;color:var(--grey);background:none;border:0;border-radius:var(--radius);cursor:pointer;white-space:nowrap}
+.nav__more-btn::after{content:'';width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-1px) rotate(45deg)}
+.nav__more-btn:hover,.nav__more.is-open .nav__more-btn{color:var(--green);background:var(--green-light)}
+.nav__more-btn.nav__link--active{color:var(--green-dark);background:var(--green-light);font-weight:600}
+.nav__more-list{display:none;position:absolute;top:calc(100% + 10px);right:0;min-width:220px;margin:0;padding:8px;list-style:none;background:var(--white);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow-md);z-index:30}
+.nav__more.is-open .nav__more-list{display:flex;flex-direction:column;gap:2px}
+.nav__more-list .nav__link{padding:10px 12px}
+@media (max-width:1100px){
+  .nav__more,.nav__more-list{display:contents}
+  .nav__more-btn{display:none}
+}
 @media (prefers-reduced-motion:reduce){
   .clients__track{animation:none;flex-wrap:wrap;width:100%;max-width:100%;justify-content:center;will-change:auto}
   .clients__list{flex-wrap:wrap;justify-content:center;gap:20px 24px;padding:0 12px}
