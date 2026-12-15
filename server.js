@@ -490,13 +490,12 @@ app.post('/api/consultation-booking', async (req, res) => {
     currentTools,
     preferredDate,
     preferredTime,
-    paymentRef,
   } = req.body || {};
 
-  if (!name || !company || !email || !phone || !requirement || !preferredDate || !preferredTime || !paymentRef) {
+  if (!name || !company || !email || !phone || !requirement || !preferredDate || !preferredTime) {
     return res.status(400).json({
       success: false,
-      message: 'Please fill in all required fields including payment reference.',
+      message: 'Please fill in all required fields.',
     });
   }
 
@@ -533,10 +532,9 @@ app.post('/api/consultation-booking', async (req, res) => {
       sender: { name: SENDER_NAME, email: SENDER_EMAIL },
       to: [{ email: NOTIFY_EMAIL, name: 'Optimize My Data' }],
       replyTo: { email: email.trim(), name: name.trim() },
-      subject: `Paid Consultation Booking - ${name.trim()} (₹1,250 plus taxes)`,
+      subject: `Consultation Booking - ${name.trim()}`,
       htmlContent: `
-        <h2>New Paid Consultation Booking</h2>
-        <p><strong>Fee:</strong> ₹1,250 plus taxes</p>
+        <h2>New Consultation Booking</h2>
         <p><strong>Name:</strong> ${escapeHtml(name)}</p>
         <p><strong>Company:</strong> ${escapeHtml(company)}</p>
         <p><strong>Email:</strong> ${escapeHtml(email)}</p>
@@ -546,7 +544,6 @@ app.post('/api/consultation-booking', async (req, res) => {
         <p><strong>Current Tools:</strong> ${escapeHtml(currentTools || 'N/A')}</p>
         <p><strong>Preferred Date:</strong> ${escapeHtml(preferredDate)}</p>
         <p><strong>Preferred Time:</strong> ${escapeHtml(preferredTime)}</p>
-        <p><strong>Payment Reference / UTR:</strong> ${escapeHtml(paymentRef)}</p>
       `,
     };
 
@@ -573,7 +570,7 @@ app.post('/api/consultation-booking', async (req, res) => {
 
     return res.json({
       success: true,
-      message: 'Thank you! Your booking request has been received. We will verify payment and confirm your Zoho Meeting slot by email.',
+      message: 'Thank you! Your booking request has been received. We will confirm your Zoho Meeting slot by email.',
     });
   } catch (error) {
     console.error('Consultation booking error:', error);

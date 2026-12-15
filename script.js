@@ -347,7 +347,6 @@
         currentTools: document.getElementById('consultTools').value.trim(),
         preferredDate: document.getElementById('consultDate').value,
         preferredTime: document.getElementById('consultTime').value,
-        paymentRef: document.getElementById('consultPaymentRef').value.trim(),
       };
 
       if (consultationSubmitBtn) {
