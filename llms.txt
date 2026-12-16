@@ -16,7 +16,7 @@ Optimize My Data works with businesses across multiple industries, including EPC
 - [Manufacturing](https://www.optimizemydata.com/industries/manufacturing), [Healthcare](https://www.optimizemydata.com/industries/healthcare), [Retail](https://www.optimizemydata.com/industries/retail), [Education](https://www.optimizemydata.com/industries/education), [Professional services](https://www.optimizemydata.com/industries/professional-services), [Non-profit](https://www.optimizemydata.com/industries/nonprofit): industry pages using the services already listed on the homepage.
 - [Paid Consultation](https://www.optimizemydata.com/consultation): Structured, paid (₹1,250 plus taxes) Zoho consultation and requirement-capture session.
 - [Blog](https://www.optimizemydata.com/blog): Articles on Zoho for operating businesses.
-  - [Leads into Zoho CRM](https://www.optimizemydata.com/blog/leads-into-zoho-crm): IndiaMART, Justdial, Facebook Ads, and Google Ads enquiries logged in the Leads module.
+  - [IndiaMART and Justdial Zoho CRM integration](https://www.optimizemydata.com/blog/leads-into-zoho-crm): IndiaMART Zoho CRM integration, Justdial leads, Facebook Lead Ads, and Google Ads lead forms logged in the Leads module.
   - [Zoho Books for textile businesses](https://www.optimizemydata.com/blog/zoho-books-for-textile-businesses): Stock, supplier costs, job work, and a cotton flow from kapas to invoice.
   - [Tally to Zoho Books](https://www.optimizemydata.com/blog/tally-to-zoho-books): Migration, GST configuration, invoicing, and training.
   - [Outgrown Excel or Tally](https://www.optimizemydata.com/blog/outgrown-excel-or-tally): Ten yes-or-no questions for manufacturers and how to read the score.
