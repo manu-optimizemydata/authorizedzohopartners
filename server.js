@@ -265,6 +265,8 @@ const legacyRedirects = {
   '/services/cloud-services': '/',
   '/zoho-consulting-bangalore.html': '/zoho-consulting-bangalore',
   '/projects/dynamic-e-commerce-platform': '/case-study/ecommerce',
+  '/services/case-studies': '/case-study',
+  '/index.html': '/',
 };
 
 Object.entries(legacyRedirects).forEach(([from, to]) => {
