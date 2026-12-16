@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Optimize My Data Blog</title>
+    <link>https://www.optimizemydata.com/blog</link>
+    <description>Notes from Optimize My Data on Zoho Mail pricing, Zoho CRM leads, Zoho Books, and moving off Tally.</description>
+    <language>en-in</language>
+    <lastBuildDate>Wed, 16 Dec 2026 21:00:00 +0530</lastBuildDate>
+    <atom:link href="https://www.optimizemydata.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zoho Mail Pricing in India</title>
+      <link>https://www.optimizemydata.com/blog/zoho-mail-pricing</link>
+      <guid isPermaLink="true">https://www.optimizemydata.com/blog/zoho-mail-pricing</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0530</pubDate>
+      <description>Zoho Mail pricing in India starts at ₹59 a user a month for a custom-domain inbox. How that differs from the large workplace suites, and what the mailbox includes.</description>
+    </item>
+    <item>
+      <title>IndiaMART and Justdial Zoho CRM Integration</title>
+      <link>https://www.optimizemydata.com/blog/leads-into-zoho-crm</link>
+      <guid isPermaLink="true">https://www.optimizemydata.com/blog/leads-into-zoho-crm</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0530</pubDate>
+      <description>IndiaMART Zoho CRM integration for buy leads and enquiries, plus Justdial, Facebook Lead Ads, and Google Ads lead forms into the Zoho CRM Leads module.</description>
+    </item>
+    <item>
+      <title>Outgrown Excel or Tally?</title>
+      <link>https://www.optimizemydata.com/blog/outgrown-excel-or-tally</link>
+      <guid isPermaLink="true">https://www.optimizemydata.com/blog/outgrown-excel-or-tally</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0530</pubDate>
+      <description>Ten yes-or-no questions for manufacturers deciding if Excel or Tally still fits, and what to do with the score.</description>
+    </item>
+    <item>
+      <title>Tally to Zoho Books Migration</title>
+      <link>https://www.optimizemydata.com/blog/tally-to-zoho-books</link>
+      <guid isPermaLink="true">https://www.optimizemydata.com/blog/tally-to-zoho-books</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0530</pubDate>
+      <description>How Optimize My Data moves a business from Tally to Zoho Books: migration, GST, invoicing, and training.</description>
+    </item>
+    <item>
+      <title>Zoho Books for Textile Businesses</title>
+      <link>https://www.optimizemydata.com/blog/zoho-books-for-textile-businesses</link>
+      <guid isPermaLink="true">https://www.optimizemydata.com/blog/zoho-books-for-textile-businesses</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0530</pubDate>
+      <description>Zoho Books for textile and cotton businesses. Track fabric, yarn, job work, and the true cost of every metre.</description>
+    </item>
+  </channel>
+</rss>

@@ -227,6 +227,18 @@ app.get('/blog/zoho-mail-pricing.html', (req, res) => {
   res.redirect(301, '/blog/zoho-mail-pricing');
 });
 
+app.get('/blog/feed.xml', (req, res) => {
+  res.setHeader('Content-Type', 'application/rss+xml; charset=utf-8');
+  res.setHeader('Cache-Control', 'no-cache');
+  res.sendFile(path.join(__dirname, 'blog', 'feed.xml'));
+});
+
+['/feed', '/rss', '/blog/feed', '/blog/rss', '/feed.xml', '/rss.xml', '/blog/rss.xml', '/blogs/feed'].forEach((from) => {
+  app.get(from, (req, res) => {
+    res.redirect(301, '/blog/feed.xml');
+  });
+});
+
 const cleanUrlRedirects = {
   '/index.html': '/',
   '/zoho-erp.html': '/zoho-erp',
