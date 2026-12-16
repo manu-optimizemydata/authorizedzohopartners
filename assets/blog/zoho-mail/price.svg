@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img">
+  <rect width="1200" height="750" fill="#F8F9FA"/>
+  <text x="72" y="88" fill="#1E7A32" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700">INDIA · ANNUAL PLAN · BEFORE TAX</text>
+  <text x="72" y="142" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="40" font-weight="800">Per person, each month</text>
+  <text x="72" y="182" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="18">List prices read in December 2026. The two tall bars are the large workplace suites.</text>
+  <line x1="72" y1="600" x2="1128" y2="600" stroke="#E5E7EB" stroke-width="2"/>
+  <g>
+    <rect x="150" y="517" width="200" height="83" rx="12" fill="#1E7A32"/>
+    <text x="250" y="486" text-anchor="middle" fill="#1E7A32" font-family="Inter, Segoe UI, sans-serif" font-size="36" font-weight="800">₹59</text>
+    <text x="250" y="644" text-anchor="middle" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Zoho Mail Lite</text>
+    <text x="250" y="672" text-anchor="middle" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="15">5 GB mailbox</text>
+  </g>
+  <g>
+    <rect x="500" y="361" width="200" height="239" rx="12" fill="#58595B"/>
+    <text x="600" y="330" text-anchor="middle" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="36" font-weight="800">~₹170</text>
+    <text x="600" y="644" text-anchor="middle" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Large suite, entry</text>
+    <text x="600" y="672" text-anchor="middle" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="15">Mail plus the workplace</text>
+  </g>
+  <g>
+    <rect x="850" y="220" width="200" height="380" rx="12" fill="#111111"/>
+    <text x="950" y="190" text-anchor="middle" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="36" font-weight="800">~₹270</text>
+    <text x="950" y="644" text-anchor="middle" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">The other suite</text>
+    <text x="950" y="672" text-anchor="middle" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="15">Mail plus the workplace</text>
+  </g>
+</svg>

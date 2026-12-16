@@ -199,6 +199,10 @@ app.get('/blog/leads-into-zoho-crm', (req, res) => {
   res.sendFile(path.join(__dirname, 'blog', 'leads-into-zoho-crm.html'));
 });
 
+app.get('/blog/zoho-mail-pricing', (req, res) => {
+  res.sendFile(path.join(__dirname, 'blog', 'zoho-mail-pricing.html'));
+});
+
 app.get('/blog.html', (req, res) => {
   res.redirect(301, '/blog');
 });
@@ -217,6 +221,10 @@ app.get('/blog/outgrown-excel-or-tally.html', (req, res) => {
 
 app.get('/blog/leads-into-zoho-crm.html', (req, res) => {
   res.redirect(301, '/blog/leads-into-zoho-crm');
+});
+
+app.get('/blog/zoho-mail-pricing.html', (req, res) => {
+  res.redirect(301, '/blog/zoho-mail-pricing');
 });
 
 const cleanUrlRedirects = {
