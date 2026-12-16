@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img">
+  <rect width="1200" height="750" fill="#F8F9FA"/>
+  
+  <rect x="80" y="48" width="1040" height="654" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <rect x="80" y="48" width="1040" height="88" rx="24" fill="#111111"/>
+  <rect x="80" y="100" width="1040" height="36" fill="#111111"/>
+  <text x="116" y="104" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700" letter-spacing="1.2">LEADS MODULE</text>
+  <text x="900" y="104" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Facebook Ads</text>
+  <text x="116" y="210" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700">LEAD SOURCE</text>
+  <rect x="116" y="228" width="240" height="48" rx="10" fill="#111111"/>
+  <text x="140" y="259" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="700">Facebook Ads</text>
+
+<text x="116" y="320" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">NAME</text>
+  <text x="360" y="320" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Rahul Mehta</text>
+  <line x1="116" y1="342" x2="1040" y2="342" stroke="#E5E7EB"/>
+<text x="116" y="390" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">MOBILE</text>
+  <text x="360" y="390" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">+91 96XXX XXXXX</text>
+  <line x1="116" y1="412" x2="1040" y2="412" stroke="#E5E7EB"/>
+<text x="116" y="460" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">CITY</text>
+  <text x="360" y="460" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Pune</text>
+  <line x1="116" y1="482" x2="1040" y2="482" stroke="#E5E7EB"/>
+<text x="116" y="530" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">CAMPAIGN</text>
+  <text x="360" y="530" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Monsoon offer</text>
+  <line x1="116" y1="552" x2="1040" y2="552" stroke="#E5E7EB"/>
+<text x="116" y="600" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">FORM</text>
+  <text x="360" y="600" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Get a quote</text>
+  <line x1="116" y1="622" x2="1040" y2="622" stroke="#E5E7EB"/>
+</svg>

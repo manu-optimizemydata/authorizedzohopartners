@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img">
+  <rect width="1200" height="750" fill="#F8F9FA"/>
+  
+  <rect x="80" y="70" width="1040" height="610" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="116" y="140" fill="#1E7A32" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700">AFTER THE LEAD IS SAVED</text>
+  <text x="116" y="196" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="36" font-weight="800">Owner, source, next step</text>
+<g transform="translate(116,280)">
+      <rect width="280" height="280" rx="18" fill="#F8F9FA" stroke="#E5E7EB"/>
+      <circle cx="48" cy="56" r="18" fill="#2BA745"/>
+      <text x="42" y="63" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="800">1</text>
+      <text x="28" y="130" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Same mobile</text>
+      <text x="28" y="176" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="16">Update the lead</text>
+      <text x="28" y="202" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="16">already on file</text>
+    </g><g transform="translate(436,280)">
+      <rect width="280" height="280" rx="18" fill="#F8F9FA" stroke="#E5E7EB"/>
+      <circle cx="48" cy="56" r="18" fill="#2BA745"/>
+      <text x="42" y="63" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="800">2</text>
+      <text x="28" y="130" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Lead source</text>
+      <text x="28" y="176" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="16">IndiaMART, Justdial,</text>
+      <text x="28" y="202" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="16">or the ad campaign</text>
+    </g><g transform="translate(756,280)">
+      <rect width="280" height="280" rx="18" fill="#F8F9FA" stroke="#E5E7EB"/>
+      <circle cx="48" cy="56" r="18" fill="#2BA745"/>
+      <text x="42" y="63" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="800">3</text>
+      <text x="28" y="130" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Assignment</text>
+      <text x="28" y="176" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="16">A rep owns it</text>
+      <text x="28" y="202" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="16">before the inbox</text>
+    </g>
+</svg>

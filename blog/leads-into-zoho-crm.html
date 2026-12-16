@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="How Optimize My Data sends IndiaMART, Justdial, Facebook Ads, and Google Ads enquiries straight into the Zoho CRM Leads module.">
+  <title>IndiaMART, Justdial, and ad leads in Zoho CRM | Optimize My Data</title>
+  <link rel="canonical" href="https://www.optimizemydata.com/blog/leads-into-zoho-crm">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Optimize My Data">
+  <meta property="og:title" content="IndiaMART, Justdial, and ad leads in Zoho CRM | Optimize My Data">
+  <meta property="og:description" content="IndiaMART, Justdial, Facebook Ads, and Google Ads can write a lead in Zoho CRM as soon as the enquiry arrives.">
+  <meta property="og:url" content="https://www.optimizemydata.com/blog/leads-into-zoho-crm">
+  <meta property="og:image" content="https://www.optimizemydata.com/assets/blog/crm-leads/hero.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IndiaMART, Justdial, and ad leads in Zoho CRM | Optimize My Data">
+  <meta name="twitter:description" content="IndiaMART, Justdial, Facebook Ads, and Google Ads can write a lead in Zoho CRM as soon as the enquiry arrives.">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=clients10">
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Every enquiry lands in the Leads module","description":"How Optimize My Data connects IndiaMART, Justdial, Facebook Ads, and Google Ads so each enquiry is logged in Zoho CRM Leads.","datePublished":"2026-12-16","dateModified":"2026-12-16","author":{"@type":"Organization","name":"Optimize My Data","url":"https://www.optimizemydata.com/"},"publisher":{"@type":"Organization","name":"Optimize My Data","logo":{"@type":"ImageObject","url":"https://www.optimizemydata.com/assets/logo.png"}},"mainEntityOfPage":"https://www.optimizemydata.com/blog/leads-into-zoho-crm","image":"https://www.optimizemydata.com/assets/blog/crm-leads/hero.svg"}
+  </script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Do these leads show up in Zoho CRM immediately?","acceptedAnswer":{"@type":"Answer","text":"IndiaMART's official push extension, Facebook Lead Ads, and a Google Ads lead-form webhook write the lead as the enquiry arrives. Justdial writes the lead when Justdial calls the webhook your account manager turns on. An older IndiaMART pull checked about every two hours. We use the push."}},
+{"@type":"Question","name":"Which Zoho CRM module do the enquiries go into?","acceptedAnswer":{"@type":"Answer","text":"The Leads module. A person becomes a contact or a deal after someone on your team qualifies them."}},
+{"@type":"Question","name":"What if the same person enquires twice?","acceptedAnswer":{"@type":"Answer","text":"We look up the mobile number first. If that lead is already in CRM, the new enquiry updates that record instead of creating a second one."}}
+]}
+  </script>
+  <style>
+
+    .tb { color: var(--dark); }
+    .tb-subnav { position: sticky; top: var(--header-height); z-index: 20; background: var(--white); border-bottom: 1px solid var(--border); }
+    .tb-subnav .container { display: flex; gap: 22px; align-items: center; min-height: 48px; overflow-x: auto; font-weight: 500; font-size: 15px; }
+    .tb-subnav a { color: var(--grey); white-space: nowrap; }
+    .tb-subnav a:hover { color: var(--green-dark); }
+    .tb section { padding: 96px 0; }
+    .tb section[id] { scroll-margin-top: 140px; }
+    .tb-alt { background: var(--off-white); }
+    .tb-hero { background: linear-gradient(180deg, var(--off-white), var(--white)); padding: 48px 0 64px; }
+    .tb-hero__grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+    .tb-badge { display: inline-block; background: var(--green-light); color: var(--green-dark); font-weight: 600; font-size: 13px; padding: 6px 14px; border-radius: 100px; margin-bottom: 20px; }
+    .tb-eyebrow { color: var(--green-dark); font-weight: 600; font-size: 15px; margin: 0 0 12px; }
+    .tb-label { color: var(--green-dark); text-transform: uppercase; letter-spacing: .05em; font-size: 13px; font-weight: 700; margin: 0 0 12px; }
+    .tb h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.15; font-weight: 800; letter-spacing: -.03em; margin: 0 0 20px; }
+    .tb h2 { font-size: clamp(28px, 4vw, 40px); line-height: 1.2; font-weight: 800; letter-spacing: -.02em; margin: 0 0 16px; }
+    .tb h3 { font-size: 22px; line-height: 1.35; font-weight: 700; margin: 0 0 12px; }
+    .tb h4 { font-size: 18px; font-weight: 700; margin: 0 0 8px; }
+    .tb p { margin: 0 0 16px; }
+    .tb-lead { font-size: 18px; color: var(--grey); max-width: 62ch; }
+    .tb-date { font-family: var(--font-mono); font-size: 13px; color: var(--grey); margin: 0 0 16px; }
+    .tb-num { font-family: var(--font-mono); font-weight: 700; font-size: 12px; color: var(--orange-text); letter-spacing: .02em; }
+    .tb-btns { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .tb-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 28px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; }
+    .tb-btn-primary { background: var(--orange); color: var(--dark); }
+    .tb-btn-primary:hover { box-shadow: 0 4px 12px rgba(243,146,33,.35); }
+    .tb-btn-secondary { border: 2px solid var(--green); color: var(--green-dark); background: transparent; }
+    .tb-facts { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 32px; box-shadow: var(--shadow-lg); }
+    .tb-facts ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+    .tb-facts li { display: grid; grid-template-columns: 36px 1fr; gap: 8px; align-items: start; }
+    .tb-facts li b { display: block; }
+    .tb-facts .tb-muted { color: var(--grey); font-size: 15px; }
+    .tb-slot { position: relative; overflow: hidden; aspect-ratio: 16 / 10; width: 100%; background: var(--off-white); border: 1.5px dashed #B9C4BC; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; gap: 6px; }
+    .tb-slot img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: contain; background: var(--white); }
+    .tb-slot:has(img) { border: 1px solid var(--border); padding: 0; background: var(--white); box-shadow: var(--shadow-sm); }
+    .tb-slot:has(img) .tb-slot__label { display: none; }
+    .tb-hero .tb-slot { margin-top: 48px; }
+    .tb-row { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding: 48px 0; border-top: 1px solid var(--border); }
+    .tb-row:first-of-type { border-top: 0; padding-top: 24px; }
+    .tb-row--flip .tb-copy { order: 2; }
+    .tb-copy ul { margin: 16px 0 0; padding-left: 20px; color: var(--grey); list-style: disc; }
+    .tb-copy li { margin-bottom: 6px; }
+    .tb-copy p { color: var(--grey); }
+    .tb-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
+    .tb-card { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    .tb-card p { color: var(--grey); font-size: 15px; margin: 0 0 12px; }
+    .tb-card p:last-child { margin-bottom: 0; }
+    .tb-card .tb-slot { margin-bottom: 20px; aspect-ratio: 16 / 9; }
+    .tb-callout { background: var(--orange-light); border-radius: 16px; padding: 28px 32px; margin-top: 40px; }
+    .tb-callout b { display: block; font-size: 18px; margin-bottom: 4px; }
+    .tb-callout span { color: var(--grey); }
+    .tb-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-top: 40px; }
+    .tb-steps-six { grid-template-columns: repeat(3, 1fr); }
+    .tb-step { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 24px; }
+    .tb-step__n { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--green); color: var(--white); font-weight: 800; margin-bottom: 14px; }
+    .tb-step p { font-size: 15px; color: var(--grey); margin: 0; }
+    .tb-two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
+    .tb-faq { display: grid; gap: 12px; margin-top: 40px; max-width: 860px; }
+    .tb-faq details { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; }
+    .tb-faq summary { font-weight: 700; font-size: 18px; cursor: pointer; }
+    .tb-faq p { margin: 12px 0 0; color: var(--grey); }
+    .tb-tablewrap { overflow-x: auto; margin-top: 32px; border: 1px solid var(--border); border-radius: 16px; background: var(--white); }
+    .tb table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 14px; }
+    .tb th, .tb td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .tb th { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--green-dark); }
+    .tb tr:last-child td { border-bottom: 0; }
+    .tb-src { font-size: 13px; color: var(--grey); margin-top: 24px; }
+    .tb-src a { color: var(--green-dark); text-decoration: underline; }
+    .tb-close { background: linear-gradient(135deg, #111111, #1A1A1A 55%, #0D2818); color: var(--white); padding: 96px 0; }
+    .tb-close h2, .tb-close p { color: var(--white); }
+    .tb-close p { color: rgba(255,255,255,.78); max-width: 60ch; }
+    .tb-close .tb-eyebrow { color: #7FD392; }
+    .tb-close .tb-btn-secondary { border-color: #7FD392; color: #7FD392; }
+    .tb-meta { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; border-top: 1px solid rgba(255,255,255,.18); padding-top: 28px; font-size: 15px; }
+    .tb-meta .l { font-family: var(--font-mono); font-size: 12px; color: rgba(255,255,255,.6); display: block; margin-bottom: 4px; }
+    .tb-meta a { color: #7FD392; }
+    @media (max-width: 1000px) { .tb-steps { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 900px) {
+      .tb-hero__grid, .tb-row, .tb-cards, .tb-two { grid-template-columns: 1fr; }
+      .tb-row { gap: 24px; }
+      .tb-row--flip .tb-copy { order: 0; }
+      .tb-steps-six { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 800px) {
+      .tb-subnav { display: none; }
+      .tb-meta { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 700px) { .tb section, .tb-close { padding: 64px 0; } .tb-hero { padding: 32px 0 48px; } }
+    @media (max-width: 600px) { .tb-steps, .tb-steps-six { grid-template-columns: 1fr; } }
+  
+  </style>
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="/" class="header__logo brand-logo">
+        <img src="/assets/favicon.png" alt="" class="brand-logo__icon" width="40" height="40">
+        <span class="brand-logo__text">
+          <span class="brand-logo__line brand-logo__line--green">OPTIMIZE MY</span>
+          <span class="brand-logo__line brand-logo__line--orange">DATA</span>
+        </span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li class="nav__item nav__item--desktop"><a href="/" class="nav__link">Home</a></li>
+          <li class="nav__item"><a href="/blog" class="nav__link nav__link--active" aria-current="page">Blog</a></li>
+          <li class="nav__item"><a href="/zoho-crm" class="nav__link">Zoho CRM</a></li>
+          <li class="nav__item"><a href="/consultation" class="nav__link">Consultation</a></li>
+          <li class="nav__item nav__item--mobile"><a href="/#enquiry-form" class="nav__link">Contact</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a href="/#enquiry-form" class="btn btn--secondary btn--nav">Request Demo</a>
+          <a href="/consultation" class="btn btn--primary btn--nav">Book Consultation</a>
+        </div>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <nav class="breadcrumb container" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span aria-hidden="true">/</span>
+    <a href="/blog">Blog</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">Leads into Zoho CRM</span>
+  </nav>
+
+  <nav class="tb-subnav" aria-label="Sections">
+    <div class="container">
+      <a href="#sources">Sources</a>
+      <a href="#indiamart">IndiaMART</a>
+      <a href="#justdial">Justdial</a>
+      <a href="#ads">Ads</a>
+      <a href="#follow-up">Follow-up</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </nav>
+
+  <main class="tb">
+    <section class="tb-hero">
+      <div class="container tb-hero__grid">
+        <div>
+          <span class="tb-badge">Authorized Zoho Partner</span>
+          <p class="tb-date">16 December 2026</p>
+          <p class="tb-eyebrow">Zoho CRM for inbound enquiries</p>
+          <h1>Every enquiry lands in the Leads module.</h1>
+          <p class="tb-lead">IndiaMART, Justdial, Facebook Ads, and Google Ads can write a lead in Zoho CRM as soon as the enquiry arrives. Optimize My Data connects those sources to the Leads module, with the phone number, the requirement, and the source on the record, and an owner assigned before anyone copies it out of an inbox.</p>
+          <div class="tb-btns">
+            <a class="tb-btn tb-btn-primary" href="/#enquiry-form">Request a Zoho Demo</a>
+            <a class="tb-btn tb-btn-secondary" href="#sources">See the sources</a>
+          </div>
+        </div>
+        <div class="tb-facts">
+          <p class="tb-label">At a glance</p>
+          <ul>
+            <li><span class="tb-num">01</span><span><b>IndiaMART</b><span class="tb-muted">Official push into Leads as the buyer enquires.</span></span></li>
+            <li><span class="tb-num">02</span><span><b>Justdial</b><span class="tb-muted">Their lead push, or the lead email, creates the same record.</span></span></li>
+            <li><span class="tb-num">03</span><span><b>Facebook Ads</b><span class="tb-muted">A lead form on Facebook or Instagram becomes a CRM lead.</span></span></li>
+            <li><span class="tb-num">04</span><span><b>Google Ads</b><span class="tb-muted">A Google lead form writes the lead as it is submitted.</span></span></li>
+            <li><span class="tb-num">05</span><span><b>Follow-up</b><span class="tb-muted">Source, owner, and the next task are on the record.</span></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container">
+        <div class="tb-slot">
+          <img src="/assets/blog/crm-leads/hero.svg" alt="IndiaMART, Justdial, Facebook Ads, and Google Ads feeding one Zoho CRM Leads list" width="1200" height="750">
+        </div>
+      </div>
+    </section>
+
+    <section id="sources" class="tb-alt">
+      <div class="container">
+        <p class="tb-eyebrow">The problem</p>
+        <h2>The enquiry is already old by the time someone types it in.</h2>
+        <p class="tb-lead">A buyer messages you on IndiaMART, calls from Justdial, or fills an ad form. If that sits in four different inboxes, the first person to reply is often not you.</p>
+        <div class="tb-cards">
+          <div class="tb-card"><p class="tb-num">01</p><h4>Four places to watch</h4><p>IndiaMART, Justdial, Meta, and Google each keep their own list. Sales only sees what someone remembered to forward.</p></div>
+          <div class="tb-card"><p class="tb-num">02</p><h4>No source on the record</h4><p>Once the details are in a sheet, you cannot tell which listing or which ad actually produced the call.</p></div>
+          <div class="tb-card"><p class="tb-num">03</p><h4>The same person, twice</h4><p>One mobile number can arrive from an ad today and from IndiaMART next week. Two records means two people calling.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="indiamart">
+      <div class="container">
+        <p class="tb-eyebrow">What we connect</p>
+        <h2>Four sources. One Leads module.</h2>
+
+        <div class="tb-row">
+          <div class="tb-copy">
+            <p class="tb-num">01 / INDIAMART</p>
+            <h3>Buy leads and direct enquiries, as they happen</h3>
+            <p>IndiaMART publishes an official extension for Zoho CRM. A paid seller turns on the Lead Manager push, and each new enquiry is written into Leads: name, mobile, email, company, city, and what they asked for. Direct enquiries, consumed buy leads, and PNS calls are marked so you can tell them apart.</p>
+            <ul>
+              <li>Real-time push, not a timed download</li>
+              <li>Older leads can be pulled in for a date range if you want the history</li>
+            </ul>
+          </div>
+          <div class="tb-slot"><img src="/assets/blog/crm-leads/indiamart.svg" alt="A Zoho CRM lead created from an IndiaMART enquiry, with city and requirement filled in" width="1200" height="750"></div>
+        </div>
+
+        <div class="tb-row tb-row--flip" id="justdial">
+          <div class="tb-copy">
+            <p class="tb-num">02 / JUSTDIAL</p>
+            <h3>The listing enquiry, without retyping it</h3>
+            <p>Justdial does not give you a settings screen for Zoho. Your Justdial account manager points their lead push at an address we create in Zoho Flow. Each enquiry then creates or updates a lead. If that push is not available yet, the lead email can be read instead, as a fallback.</p>
+            <ul>
+              <li>Name, phone, city, and the requirement on the lead</li>
+              <li>Lead source set to Justdial so the report stays honest</li>
+            </ul>
+          </div>
+          <div class="tb-slot"><img src="/assets/blog/crm-leads/justdial.svg" alt="A Zoho CRM lead created from a Justdial listing enquiry" width="1200" height="750"></div>
+        </div>
+
+        <div class="tb-row" id="ads">
+          <div class="tb-copy">
+            <p class="tb-num">03 / FACEBOOK ADS</p>
+            <h3>The lead form, not a spreadsheet export</h3>
+            <p>Someone fills a lead form on Facebook or Instagram. Zoho LeadChain, or the Facebook Lead Ads connection, maps those answers onto a lead and can tag the campaign it came from. The sales team does not wait for a CSV at the end of the day.</p>
+            <ul>
+              <li>Form fields mapped to the lead, including a default lead source</li>
+              <li>The campaign stays attached, so you can see which ad is worth the spend</li>
+            </ul>
+          </div>
+          <div class="tb-slot"><img src="/assets/blog/crm-leads/facebook.svg" alt="A Zoho CRM lead created from a Facebook lead form, with the campaign named" width="1200" height="750"></div>
+        </div>
+
+        <div class="tb-row tb-row--flip">
+          <div class="tb-copy">
+            <p class="tb-num">04 / GOOGLE ADS</p>
+            <h3>The Google form writes the lead as it is submitted</h3>
+            <p>A Google Ads lead form can call Zoho the moment someone submits it. LeadChain is the usual bridge: the form, the webhook, and the Leads module. Zoho CRM's own Google Ads connection is what ties that lead back to the campaign and the spend.</p>
+            <ul>
+              <li>The lead exists before the person closes the form</li>
+              <li>Lead source is Google Ads, with the campaign on the record</li>
+            </ul>
+          </div>
+          <div class="tb-slot"><img src="/assets/blog/crm-leads/google.svg" alt="A Zoho CRM lead created from a Google Ads lead form" width="1200" height="750"></div>
+        </div>
+
+        <div class="tb-tablewrap">
+          <table>
+            <thead><tr><th>Source</th><th>What arrives on the lead</th><th>How it gets there</th></tr></thead>
+            <tbody>
+              <tr><td>IndiaMART</td><td>Name, mobile, email, company, city, requirement, and whether it was a direct enquiry, a buy lead, or a PNS call</td><td>IndiaMART's official Zoho CRM extension, using their push</td></tr>
+              <tr><td>Justdial</td><td>Name, phone, city, and the requirement</td><td>Justdial's lead push into Zoho Flow, or the lead email if the push is not on yet</td></tr>
+              <tr><td>Facebook Ads</td><td>The form answers, plus the campaign</td><td>Zoho LeadChain, or the Facebook Lead Ads connection, into Leads</td></tr>
+              <tr><td>Google Ads</td><td>The form answers, plus the campaign</td><td>A lead-form webhook through Zoho LeadChain, with Google Ads connected in CRM for the spend</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="tb-callout">
+          <b>Leads, not contacts.</b>
+          <span>The enquiry is logged in the Leads module. It becomes a contact or a deal after someone on your team qualifies it. That is the same place website forms and walk-ins should land, so the pipeline is one list.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="follow-up" class="tb-alt">
+      <div class="container">
+        <p class="tb-eyebrow">After the record exists</p>
+        <h2>The lead has an owner before it sits in anyone's inbox.</h2>
+        <p class="tb-lead">Creating the record is the first half. The useful half is that the right person sees it, and that a repeat enquiry does not become a second lead.</p>
+        <div class="tb-slot" style="margin-top:32px"><img src="/assets/blog/crm-leads/assign.svg" alt="Three steps after a lead is saved: match the mobile number, keep the source, and assign an owner" width="1200" height="750"></div>
+        <div class="tb-cards">
+          <div class="tb-card"><p class="tb-num">01</p><h4>Match the mobile number</h4><p>If that number is already a lead, the new enquiry updates it. The source of this enquiry is still recorded.</p></div>
+          <div class="tb-card"><p class="tb-num">02</p><h4>Keep the source</h4><p>Lead source is IndiaMART, Justdial, Facebook Ads, or Google Ads. Reports can then show which one is actually producing conversations.</p></div>
+          <div class="tb-card"><p class="tb-num">03</p><h4>Assign an owner</h4><p>An assignment rule gives the lead to a person or a round robin. A task or a WhatsApp follow-up can start from the same record. <a href="/zoho-crm">Zoho CRM setup</a> is where that workflow lives.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="approach">
+      <div class="container">
+        <p class="tb-eyebrow">How Optimize My Data delivers it</p>
+        <h2>Five steps, one test enquiry from each source.</h2>
+        <p class="tb-lead">We do not switch on every channel and hope. Each source is connected, mapped, and checked with a real enquiry before the team is asked to stop using the old inbox.</p>
+        <div class="tb-steps">
+          <div class="tb-step"><div class="tb-step__n">1</div><h4>List the sources</h4><p>Which IndiaMART account, which Justdial listing, and which ad accounts actually receive enquiries.</p></div>
+          <div class="tb-step"><div class="tb-step__n">2</div><h4>Connect each one</h4><p>The IndiaMART extension, the Justdial push, and the Facebook and Google lead forms.</p></div>
+          <div class="tb-step"><div class="tb-step__n">3</div><h4>Map the fields</h4><p>Name, mobile, city, requirement, campaign, and lead source, into the layout your team already uses.</p></div>
+          <div class="tb-step"><div class="tb-step__n">4</div><h4>Send a test</h4><p>One enquiry from each source. We confirm it is a lead, not a duplicate, and that someone owns it.</p></div>
+          <div class="tb-step"><div class="tb-step__n">5</div><h4>Hand it to sales</h4><p>The team works the Leads module. The old export becomes the backup, not the process.</p></div>
+        </div>
+        <div class="tb-two">
+          <div class="tb-card"><h4>Who it suits</h4><p>Businesses that already pay for IndiaMART or Justdial, or that run lead forms on Facebook and Google, and still copy those enquiries into a sheet or into CRM by hand.</p></div>
+          <div class="tb-card"><h4>What to bring to a first call</h4><p>The accounts that receive enquiries, a sample lead from each, and who should own a new lead on a weekday morning. The <a href="/consultation">paid consultation</a> is ₹1,250 plus taxes for 45–60 minutes and includes a BRD-based summary.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="tb-alt">
+      <div class="container">
+        <p class="tb-eyebrow">Questions</p>
+        <h2>Common questions about leads from these platforms.</h2>
+        <div class="tb-faq">
+          <details open>
+            <summary>Do these leads show up immediately?</summary>
+            <p>IndiaMART's current official extension pushes the lead as it is created. Facebook Lead Ads and a Google lead-form webhook do the same. Justdial depends on their team turning on the lead push. The older IndiaMART pull checked about every two hours. That is the one we do not use for a new setup.</p>
+          </details>
+          <details>
+            <summary>Which module do they go into?</summary>
+            <p>Leads. A contact or a deal is a later step, after someone qualifies the enquiry. Keeping the first record in Leads is what makes the pipeline one list.</p>
+          </details>
+          <details>
+            <summary>What if the same person enquires twice?</summary>
+            <p>We search the mobile number first. If the lead exists, the new enquiry updates that record and keeps a note of the latest source. It does not open a second lead for the same number.</p>
+          </details>
+        </div>
+        <p class="tb-src">IndiaMART's push is their official Zoho CRM extension for paid sellers. Facebook and Google lead forms are connected through Zoho LeadChain, and Google Ads can also be connected inside Zoho CRM so the campaign stays with the lead. Justdial is configured by their account team against an address we provide.</p>
+      </div>
+    </section>
+
+    <section class="tb-close">
+      <div class="container">
+        <p class="tb-eyebrow">Next step</p>
+        <h2>Send one enquiry from each place you actually use.</h2>
+        <p>We will show you that lead in Zoho CRM, with the source and an owner, before you turn the old inbox off.</p>
+        <div class="tb-btns">
+          <a class="tb-btn tb-btn-primary" href="/#enquiry-form">Request a Zoho Demo</a>
+          <a class="tb-btn tb-btn-secondary" href="/zoho-crm">Zoho CRM</a>
+        </div>
+        <div class="tb-meta">
+          <div><span class="l">COMPANY</span>Optimize My Data (OMD), Authorized Zoho Partner</div>
+          <div><span class="l">WEBSITE</span><a href="https://www.optimizemydata.com">www.optimizemydata.com</a></div>
+          <div><span class="l">ALL LINKS</span><a href="https://linkthread.in/optimizemydata">linkthread.in/optimizemydata</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="/" class="brand-logo brand-logo--footer">
+          <img src="/assets/favicon.png" alt="" class="brand-logo__icon" width="36" height="36" loading="lazy">
+          <span class="brand-logo__text">
+            <span class="brand-logo__line brand-logo__line--green">OPTIMIZE MY</span>
+            <span class="brand-logo__line brand-logo__line--orange">DATA</span>
+          </span>
+        </a>
+        <p class="footer__tagline">Data is everything</p>
+        <p class="footer__partner">Authorized Zoho Partner</p>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4 class="footer__heading">Services</h4>
+          <ul>
+            <li><a href="/zoho-crm">Zoho CRM</a></li>
+            <li><a href="/zoho-books">Zoho Books</a></li>
+            <li><a href="/zoho-inventory">Zoho Inventory</a></li>
+            <li><a href="/zoho-erp">Zoho ERP</a></li>
+            <li><a href="/zoho-one">Zoho One</a></li>
+            <li><a href="/website-development">Website Development</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__heading">Company</h4>
+          <ul>
+            <li><a href="/#why-us">About Us</a></li>
+            <li><a href="/#framework">Our Process</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/consultation">Paid Consultation</a></li>
+            <li><a href="/case-study">Case Studies</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/website-development">Website Development</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__heading">Contact</h4>
+          <ul>
+            <li class="footer__address">#16, Gajanana, 8th Cross SW Extn</li>
+            <li class="footer__address">Malleswaram, Bangalore 560003</li>
+            <li><a href="tel:+917892064440">+91 78920 64440</a></li>
+            <li><a href="mailto:manu@optimizemydata.com">manu@optimizemydata.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <img src="/assets/zoho-authorized-partner.png" alt="Zoho Authorized Partner" class="footer__partner-badge" width="120" height="32" loading="lazy">
+        <p>&copy; 2026 Optimize My Data. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>

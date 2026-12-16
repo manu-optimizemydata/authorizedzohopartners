@@ -195,6 +195,10 @@ app.get('/blog/outgrown-excel-or-tally', (req, res) => {
   res.sendFile(path.join(__dirname, 'blog', 'outgrown-excel-or-tally.html'));
 });
 
+app.get('/blog/leads-into-zoho-crm', (req, res) => {
+  res.sendFile(path.join(__dirname, 'blog', 'leads-into-zoho-crm.html'));
+});
+
 app.get('/blog.html', (req, res) => {
   res.redirect(301, '/blog');
 });
@@ -209,6 +213,10 @@ app.get('/blog/tally-to-zoho-books.html', (req, res) => {
 
 app.get('/blog/outgrown-excel-or-tally.html', (req, res) => {
   res.redirect(301, '/blog/outgrown-excel-or-tally');
+});
+
+app.get('/blog/leads-into-zoho-crm.html', (req, res) => {
+  res.redirect(301, '/blog/leads-into-zoho-crm');
 });
 
 const cleanUrlRedirects = {

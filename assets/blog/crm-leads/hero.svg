@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img">
+  <rect width="1200" height="750" fill="#F8F9FA"/>
+  
+  <text x="64" y="92" fill="#1E7A32" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700">SOURCES</text>
+  <text x="64" y="140" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="36" font-weight="800">Into one list</text>
+  <g>
+    <rect x="64" y="190" width="280" height="64" rx="12" fill="#F39221"/>
+    <text x="88" y="230" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">IndiaMART</text>
+  </g>
+  <g>
+    <rect x="64" y="274" width="280" height="64" rx="12" fill="#1E7A32"/>
+    <text x="88" y="314" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Justdial</text>
+  </g>
+  <g>
+    <rect x="64" y="358" width="280" height="64" rx="12" fill="#111111"/>
+    <text x="88" y="398" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Facebook Ads</text>
+  </g>
+  <g>
+    <rect x="64" y="442" width="280" height="64" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="88" y="482" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Google Ads</text>
+  </g>
+  <path d="M390 360 H470" stroke="#2BA745" stroke-width="4" fill="none"/>
+  <path d="M458 348 L478 360 L458 372" fill="#2BA745"/>
+  <g transform="translate(500,0)">
+    <rect x="24" y="24" width="672" height="702" rx="20" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="48" y="78" fill="#1E7A32" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">LEADS MODULE</text>
+  <text x="48" y="118" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="800">Just arrived</text>
+    <g>
+    <rect x="48" y="150" width="624" height="88" rx="14" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="92" cy="194" r="8" fill="#F39221"/>
+    <text x="116" y="188" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Amit Sharma</text>
+    <text x="116" y="216" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="16">IndiaMART · Meerut</text>
+    <text x="560" y="200" fill="#1E7A32" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">New lead</text>
+  </g>
+    <g>
+    <rect x="48" y="254" width="624" height="88" rx="14" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="92" cy="298" r="8" fill="#2BA745"/>
+    <text x="116" y="292" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Priya Nair</text>
+    <text x="116" y="320" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="16">Justdial · Kochi</text>
+    <text x="560" y="304" fill="#1E7A32" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">New lead</text>
+  </g>
+    <g>
+    <rect x="48" y="358" width="624" height="88" rx="14" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="92" cy="402" r="8" fill="#111111"/>
+    <text x="116" y="396" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Rahul Mehta</text>
+    <text x="116" y="424" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="16">Facebook Ads · Pune</text>
+    <text x="560" y="408" fill="#1E7A32" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">New lead</text>
+  </g>
+    <g>
+    <rect x="48" y="462" width="624" height="88" rx="14" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="92" cy="506" r="8" fill="#A8560A"/>
+    <text x="116" y="500" fill="#111111" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">Neha Iyer</text>
+    <text x="116" y="528" fill="#58595B" font-family="Inter, Segoe UI, sans-serif" font-size="16">Google Ads · Bengaluru</text>
+    <text x="560" y="512" fill="#1E7A32" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700">New lead</text>
+  </g>
+  </g>
+
+</svg>
