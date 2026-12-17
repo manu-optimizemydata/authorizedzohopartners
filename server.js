@@ -630,6 +630,46 @@ app.post('/api/consultation-booking', async (req, res) => {
   }
 });
 
+const INDEXNOW_KEY = 'e50b6b12403f4c2a86284e321a1107ab';
+const INDEXNOW_HOST = 'www.optimizemydata.com';
+
+function submitIndexNow() {
+  if (process.env.RENDER !== 'true') return;
+  let sitemap;
+  try {
+    sitemap = fs.readFileSync(path.join(__dirname, 'sitemap.xml'), 'utf8');
+  } catch (error) {
+    console.error('IndexNow sitemap read failed:', error);
+    return;
+  }
+  const urlList = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1].trim());
+  if (!urlList.length) return;
+  const payload = JSON.stringify({
+    host: INDEXNOW_HOST,
+    key: INDEXNOW_KEY,
+    keyLocation: `https://${INDEXNOW_HOST}/${INDEXNOW_KEY}.txt`,
+    urlList,
+  });
+  const post = () => fetch('https://api.indexnow.org/indexnow', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json; charset=utf-8' },
+    body: payload,
+  });
+  post()
+    .then(async (response) => {
+      if (response.status !== 403 && response.status !== 422) {
+        console.log(`IndexNow ${response.status} for ${urlList.length} URLs`);
+        return;
+      }
+      await new Promise((resolve) => setTimeout(resolve, 15000));
+      const retry = await post();
+      console.log(`IndexNow retry ${retry.status} for ${urlList.length} URLs`);
+    })
+    .catch((error) => {
+      console.error('IndexNow submit failed:', error);
+    });
+}
+
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Optimize My Data site running at http://localhost:${PORT}`);
   if (BREVO_API_KEY) {
@@ -637,4 +677,5 @@ app.listen(PORT, '0.0.0.0', () => {
   } else {
     console.warn('WARNING: BREVO_API_KEY is not set. Contact and consultation forms will fail.');
   }
+  submitIndexNow();
 });
