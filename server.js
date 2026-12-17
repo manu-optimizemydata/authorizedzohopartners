@@ -190,6 +190,14 @@ app.get('/website-development', (req, res) => {
   res.sendFile(path.join(__dirname, 'website-development.html'));
 });
 
+app.get('/custom-software-development', (req, res) => {
+  res.sendFile(path.join(__dirname, 'custom-software-development.html'));
+});
+
+app.get('/custom-software-development.html', (req, res) => {
+  res.redirect(301, '/custom-software-development');
+});
+
 app.get('/blog', (req, res) => {
   res.sendFile(path.join(__dirname, 'blog.html'));
 });
@@ -299,7 +307,7 @@ const legacyRedirects = {
   '/contact-us': '/consultation',
   '/testimonial': '/case-study',
   '/brookesmanagement': '/case-study',
-  '/appdevelopment': '/website-development',
+  '/appdevelopment': '/custom-software-development',
   '/services/website-development': '/website-development',
   '/services/cloud-services': '/',
   '/zoho-consulting-bangalore.html': '/zoho-consulting-bangalore',

@@ -1,6 +1,6 @@
 # Optimize My Data
 
-> Optimize My Data is an Authorized Zoho Partner based in India, helping businesses implement, customize, and support the Zoho suite — including Zoho CRM, Zoho Books, Zoho Inventory, Zoho ERP, and Zoho One. Services include consulting, implementation, data migration (including from Tally), integration, training, and ongoing support.
+> Optimize My Data is an Authorized Zoho Partner based in India, helping businesses implement, customize, and support the Zoho suite — including Zoho CRM, Zoho Books, Zoho Inventory, Zoho ERP, and Zoho One. Services include consulting, implementation, custom software on Zoho (Creator apps, custom modules, and integrations), data migration (including from Tally), training, and ongoing support.
 
 Optimize My Data works with businesses across multiple industries, including EPC/solar, travel & tourism, automobile dealerships, food & beverage/restaurants, manufacturing, healthcare, retail & e-commerce, education, professional services, and non-profits.
 
@@ -12,6 +12,7 @@ Optimize My Data works with businesses across multiple industries, including EPC
 - [Zoho Books](https://www.optimizemydata.com/zoho-books): Books implementation, Tally migration, GST configuration, and exporter LUT settings kept in the books.
 - [Zoho Inventory](https://www.optimizemydata.com/zoho-inventory): Warehouses, purchase orders, sales orders, barcodes, e-commerce connections, and stock reporting.
 - [Zoho One](https://www.optimizemydata.com/zoho-one): Consulting for a connected setup across sales, finance, HR, operations, support, and reporting.
+- [Custom software development](https://www.optimizemydata.com/custom-software-development): Zoho Creator apps, custom modules, and integrations that write into CRM, Books, Inventory, and ERP. The public website is a separate page.
 - [Zoho consulting in Bangalore](https://www.optimizemydata.com/zoho-consulting-bangalore): Authorized Zoho Partner office in Malleswaram, Bangalore.
 - [Manufacturing](https://www.optimizemydata.com/industries/manufacturing), [Healthcare](https://www.optimizemydata.com/industries/healthcare), [Retail](https://www.optimizemydata.com/industries/retail), [Education](https://www.optimizemydata.com/industries/education), [Professional services](https://www.optimizemydata.com/industries/professional-services), [Non-profit](https://www.optimizemydata.com/industries/nonprofit): industry pages using the services already listed on the homepage.
 - [Consultation](https://www.optimizemydata.com/consultation): A 45–60 minute Zoho Meeting on apps, workflows, and a BRD-based requirement summary.
