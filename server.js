@@ -41,6 +41,17 @@ const express = require('express');
 const app = express();
 const PORT = process.env.PORT || 3000;
 
+// Bing and Google should see one host. Cloudflare already redirects the public
+// site, and this covers any request that still arrives on the bare domain.
+app.set('trust proxy', true);
+app.use((req, res, next) => {
+  if (req.hostname.toLowerCase() === 'optimizemydata.com') {
+    res.redirect(301, `https://www.optimizemydata.com${req.originalUrl}`);
+    return;
+  }
+  next();
+});
+
 const BREVO_API_KEY = envValue('BREVO_API_KEY') || null;
 const NOTIFY_EMAIL = envValue('BREVO_NOTIFY_EMAIL') || 'manu@optimizemydata.com';
 const SENDER_EMAIL = envValue('BREVO_SENDER_EMAIL') || NOTIFY_EMAIL;

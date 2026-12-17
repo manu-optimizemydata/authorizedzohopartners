@@ -309,7 +309,7 @@
     });
   }
 
-  // Paid consultation booking form
+  // Consultation booking form
   const consultationForm = document.getElementById('consultationForm');
   const consultationFeedback = document.getElementById('consultationFeedback');
   const consultationFields = document.getElementById('consultationFields');
