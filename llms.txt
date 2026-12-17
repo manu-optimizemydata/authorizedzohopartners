@@ -14,7 +14,7 @@ Optimize My Data works with businesses across multiple industries, including EPC
 - [Zoho One](https://www.optimizemydata.com/zoho-one): Consulting for a connected setup across sales, finance, HR, operations, support, and reporting.
 - [Zoho consulting in Bangalore](https://www.optimizemydata.com/zoho-consulting-bangalore): Authorized Zoho Partner office in Malleswaram, Bangalore.
 - [Manufacturing](https://www.optimizemydata.com/industries/manufacturing), [Healthcare](https://www.optimizemydata.com/industries/healthcare), [Retail](https://www.optimizemydata.com/industries/retail), [Education](https://www.optimizemydata.com/industries/education), [Professional services](https://www.optimizemydata.com/industries/professional-services), [Non-profit](https://www.optimizemydata.com/industries/nonprofit): industry pages using the services already listed on the homepage.
-- [Paid Consultation](https://www.optimizemydata.com/consultation): Structured, paid (₹1,250 plus taxes) Zoho consultation and requirement-capture session.
+- [Consultation](https://www.optimizemydata.com/consultation): A 45–60 minute Zoho Meeting on apps, workflows, and a BRD-based requirement summary.
 - [Blog](https://www.optimizemydata.com/blog): Articles on Zoho for operating businesses. Feed: https://www.optimizemydata.com/blog/feed.xml
   - [Zoho Mail pricing](https://www.optimizemydata.com/blog/zoho-mail-pricing): Zoho Mail pricing in India, from ₹59 a user a month, and how that differs from the large workplace suites.
   - [IndiaMART and Justdial Zoho CRM integration](https://www.optimizemydata.com/blog/leads-into-zoho-crm): IndiaMART Zoho CRM integration, Justdial leads, Facebook Lead Ads, and Google Ads lead forms logged in the Leads module.
@@ -38,6 +38,6 @@ Optimize My Data works with businesses across multiple industries, including EPC
 
 Discover current processes, design the Zoho architecture, implement and integrate apps, train users, then optimize workflows and reporting. A small CRM rollout can take a few weeks; a company-wide implementation can take several months.
 
-## Paid consultation
+## Consultation
 
-A 45-60 minute one-to-one Zoho consultation via Zoho Meeting costs ₹1,250 plus taxes and includes a BRD-based requirement summary. Book at https://www.optimizemydata.com/consultation
+A 45–60 minute one-to-one Zoho consultation via Zoho Meeting includes a requirement discussion and a BRD-based summary. Book at https://www.optimizemydata.com/consultation
