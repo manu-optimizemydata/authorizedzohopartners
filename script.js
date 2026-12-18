@@ -157,6 +157,7 @@
       faqList.classList.add('faq-list--expanded');
       faqShowMore.setAttribute('aria-expanded', 'true');
       faqShowMore.hidden = true;
+      requestAnimationFrame(measureSections);
     });
   }
 
@@ -164,6 +165,12 @@
   const mobileCtaBar = document.getElementById('mobileCtaBar');
   const heroSection = document.getElementById('hero');
   const mobileMq = window.matchMedia('(max-width: 768px)');
+
+  let heroHeight = 0;
+
+  function measureHero() {
+    heroHeight = heroSection ? heroSection.offsetHeight : 0;
+  }
 
   function updateMobileCtaBar() {
     if (!mobileCtaBar || !heroSection) return;
@@ -174,14 +181,16 @@
       return;
     }
 
-    const pastHero = window.scrollY > heroSection.offsetHeight * 0.5;
+    const pastHero = window.scrollY > heroHeight * 0.5;
     mobileCtaBar.hidden = !pastHero;
     document.body.classList.toggle('has-mobile-cta', pastHero);
   }
 
   window.addEventListener('scroll', updateMobileCtaBar, { passive: true });
-  mobileMq.addEventListener('change', updateMobileCtaBar);
-  updateMobileCtaBar();
+  mobileMq.addEventListener('change', function () {
+    measureHero();
+    updateMobileCtaBar();
+  });
 
   // Scroll reveal animation
   const revealElements = document.querySelectorAll(
@@ -211,13 +220,25 @@
   // Active nav link highlighting
   const sections = document.querySelectorAll('section[id]');
 
+  let sectionBoxes = [];
+
+  function measureSections() {
+    sectionBoxes = Array.prototype.map.call(sections, function (section) {
+      return {
+        id: section.getAttribute('id'),
+        top: section.offsetTop,
+        height: section.offsetHeight
+      };
+    });
+  }
+
   function highlightNav() {
     const scrollY = window.scrollY + 100;
 
-    sections.forEach(function (section) {
-      const sectionTop = section.offsetTop;
-      const sectionHeight = section.offsetHeight;
-      const sectionId = section.getAttribute('id');
+    sectionBoxes.forEach(function (section) {
+      const sectionTop = section.top;
+      const sectionHeight = section.height;
+      const sectionId = section.id;
 
       if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
         navLinks.forEach(function (link) {
@@ -235,6 +256,15 @@
   }
 
   window.addEventListener('scroll', highlightNav, { passive: true });
+  window.addEventListener('resize', function () {
+    measureHero();
+    measureSections();
+  });
+  requestAnimationFrame(function () {
+    measureHero();
+    measureSections();
+    updateMobileCtaBar();
+  });
 
   // Hero contact form → Brevo API (via server)
   const heroForm = document.getElementById('heroForm');
