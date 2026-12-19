@@ -52,6 +52,38 @@ app.use((req, res, next) => {
   next();
 });
 
+// AI visibility log: one JSON line per page view from an AI crawler or an AI
+// assistant's referral. Search the Render logs for "AI_VISIT". No IP is stored.
+const AI_AGENTS = [
+  ['ChatGPT-User', /ChatGPT-User/i], ['OAI-SearchBot', /OAI-SearchBot/i], ['GPTBot', /GPTBot/i],
+  ['PerplexityBot', /PerplexityBot/i], ['Perplexity-User', /Perplexity-User/i],
+  ['ClaudeBot', /ClaudeBot/i], ['Claude-User', /Claude-User/i], ['Claude-SearchBot', /Claude-SearchBot/i],
+  ['Google-Extended', /Google-Extended/i], ['Googlebot', /Googlebot/i], ['Bingbot', /bingbot/i],
+  ['Applebot', /Applebot/i], ['Bytespider', /Bytespider/i], ['CCBot', /CCBot/i],
+];
+const AI_REFERRERS = ['chatgpt.com', 'chat.openai.com', 'perplexity.ai', 'gemini.google.com',
+  'copilot.microsoft.com', 'claude.ai', 'you.com', 'phind.com', 'bard.google.com'];
+app.use((req, res, next) => {
+  if (req.method === 'GET' && !/\.[a-z0-9]{2,5}$/i.test(req.path) && !req.path.startsWith('/api/')) {
+    const ua = req.get('user-agent') || '';
+    const agent = AI_AGENTS.find(([, re]) => re.test(ua));
+    let refHost = '';
+    try { refHost = new URL(req.get('referer') || '').hostname.toLowerCase(); } catch (e) { /* no referrer */ }
+    const aiRef = AI_REFERRERS.find((h) => refHost === h || refHost.endsWith('.' + h));
+    if (agent || aiRef) {
+      console.log('AI_VISIT ' + JSON.stringify({
+        at: new Date().toISOString(),
+        kind: agent ? 'crawler' : 'referral',
+        who: agent ? agent[0] : aiRef,
+        path: req.path,
+        ref: refHost || undefined,
+        utm: req.query.utm_source || undefined,
+      }));
+    }
+  }
+  next();
+});
+
 const BREVO_API_KEY = envValue('BREVO_API_KEY') || null;
 const NOTIFY_EMAIL = envValue('BREVO_NOTIFY_EMAIL') || 'manu@optimizemydata.com';
 const SENDER_EMAIL = envValue('BREVO_SENDER_EMAIL') || NOTIFY_EMAIL;
