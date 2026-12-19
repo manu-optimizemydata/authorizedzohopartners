@@ -42,10 +42,11 @@
 .clients__track{display:flex;width:max-content;max-width:none;align-items:center;animation:clients-scroll 44s linear infinite;will-change:transform}
 .clients__list{display:flex;flex-wrap:nowrap;align-items:center;gap:64px;list-style:none;margin:0;padding:0 32px;flex-shrink:0}
 .clients__list li{flex:0 0 auto}
-.clients__list a{display:flex;align-items:center;justify-content:center;min-height:48px;min-width:0;padding:0 4px}
+.clients__list a,.clients__list .clients__logo{display:flex;align-items:center;justify-content:center;min-height:48px;min-width:0;padding:0 4px}
 .clients__list img{height:42px;width:auto;max-width:160px;object-fit:contain;flex-shrink:0;opacity:1;transition:opacity var(--transition)}
 .clients__list img.clients__mark{height:56px;max-width:72px}
 .clients__list img.clients__stack{height:64px;max-width:110px}
+.clients__list img.clients__hearts{height:76px;max-width:48px}
 .clients__list a:focus-visible img{opacity:1}
 @media (hover:hover) and (pointer:fine){
   .clients__marquee:hover .clients__track{animation-play-state:paused}
@@ -57,10 +58,11 @@
   .clients__title{margin-bottom:20px;font-size:clamp(22px,6.4vw,28px);line-height:1.2}
   .clients__marquee{-webkit-mask-image:linear-gradient(to right,transparent 0,black 8%,black 92%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,black 8%,black 92%,transparent 100%)}
   .clients__list{gap:28px;padding:0 16px}
-  .clients__list a{min-height:44px}
+  .clients__list a,.clients__list .clients__logo{min-height:44px}
   .clients__list img{height:32px;max-width:120px}
   .clients__list img.clients__mark{height:40px;max-width:52px}
   .clients__list img.clients__stack{height:48px;max-width:84px}
+  .clients__list img.clients__hearts{height:64px;max-width:42px}
   .clients__track{animation-duration:32s}
 }
 @media (max-width:480px){
@@ -68,6 +70,7 @@
   .clients__list img{height:28px;max-width:108px}
   .clients__list img.clients__mark{height:36px;max-width:46px}
   .clients__list img.clients__stack{height:42px;max-width:72px}
+  .clients__list img.clients__hearts{height:56px;max-width:36px}
 }
 .nav__more{position:relative;display:flex;align-items:center}
 .nav__more-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 10px;font-family:var(--font-sans);font-size:13px;font-weight:500;color:var(--grey);background:none;border:0;border-radius:var(--radius);cursor:pointer;white-space:nowrap}
