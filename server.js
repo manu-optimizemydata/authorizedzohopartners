@@ -578,7 +578,8 @@ app.post('/api/canada-enquiry', async (req, res) => {
   const message = String(body.message || '').trim();
   const needs = Array.isArray(body.needs) ? body.needs.map((item) => String(item).trim()).filter(Boolean) : [];
   const allowedAudience = {
-    'india-canada': 'Expanding from India to Canada',
+    'expand-canada': 'Expanding to Canada from another country',
+    'india-canada': 'Expanding to Canada from another country',
     'canada-based': 'Canadian business looking to scale',
   };
 
