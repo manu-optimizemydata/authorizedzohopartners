@@ -204,6 +204,14 @@ app.get('/zoho-consulting-bangalore', (req, res) => {
   res.sendFile(path.join(__dirname, 'zoho-consulting-bangalore.html'));
 });
 
+app.get('/canada', (req, res) => {
+  res.sendFile(path.join(__dirname, 'canada.html'));
+});
+
+app.get('/canada.html', (req, res) => {
+  res.redirect(301, '/canada');
+});
+
 app.get('/zoho-inventory', (req, res) => {
   res.sendFile(path.join(__dirname, 'zoho-inventory.html'));
 });
@@ -547,6 +555,87 @@ app.post('/api/contact', async (req, res) => {
     });
   } catch (error) {
     console.error('Contact form error:', error);
+    return res.status(500).json({
+      success: false,
+      message: 'Something went wrong. Please try again or contact us at manu@optimizemydata.com.',
+    });
+  }
+});
+
+app.post('/api/canada-enquiry', async (req, res) => {
+  const body = req.body || {};
+  if (String(body.website || '').trim()) {
+    return res.json({
+      success: true,
+      message: 'Thank you. Your enquiry has been received.',
+    });
+  }
+
+  const name = String(body.name || '').trim();
+  const email = String(body.email || '').trim();
+  const company = String(body.company || '').trim();
+  const audience = String(body.audience || '').trim();
+  const message = String(body.message || '').trim();
+  const needs = Array.isArray(body.needs) ? body.needs.map((item) => String(item).trim()).filter(Boolean) : [];
+  const allowedAudience = {
+    'india-canada': 'Expanding from India to Canada',
+    'canada-based': 'Canadian business looking to scale',
+  };
+
+  if (!name || !email || !allowedAudience[audience] || !needs.length) {
+    return res.status(400).json({
+      success: false,
+      message: 'Please fill in your name, email, which describes you, and at least one need.',
+    });
+  }
+
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailPattern.test(email)) {
+    return res.status(400).json({
+      success: false,
+      message: 'Please enter a valid email address.',
+    });
+  }
+
+  if (!BREVO_API_KEY) {
+    return res.status(500).json({
+      success: false,
+      message: 'Server configuration error. API key is missing.',
+    });
+  }
+
+  try {
+    const emailResult = await brevoRequest('/smtp/email', {
+      sender: { name: SENDER_NAME, email: SENDER_EMAIL },
+      to: [{ email: NOTIFY_EMAIL, name: 'Optimize My Data' }],
+      replyTo: { email, name },
+      subject: `Canada enquiry from ${name}`,
+      htmlContent: `
+        <h2>Canada page enquiry</h2>
+        <p><strong>Name:</strong> ${escapeHtml(name)}</p>
+        <p><strong>Email:</strong> ${escapeHtml(email)}</p>
+        <p><strong>Company:</strong> ${escapeHtml(company || 'N/A')}</p>
+        <p><strong>Which describes you:</strong> ${escapeHtml(allowedAudience[audience])}</p>
+        <p><strong>Needs:</strong> ${escapeHtml(needs.join(', '))}</p>
+        <p><strong>Message:</strong></p>
+        <p>${escapeHtml(message || 'N/A').replace(/\n/g, '<br>')}</p>
+      `,
+    });
+
+    if (!emailResult.ok) {
+      console.error('Canada enquiry email error:', emailResult.status, emailResult.data);
+      return res.status(502).json({
+        success: false,
+        message: 'Unable to submit your enquiry right now. Please try again or email us directly.',
+      });
+    }
+
+    return res.json({
+      success: true,
+      message: 'Thank you. Your enquiry has been submitted. We will contact you shortly.',
+    });
+  } catch (error) {
+    console.error('Canada enquiry error:', error);
     return res.status(500).json({
       success: false,
       message: 'Something went wrong. Please try again or contact us at manu@optimizemydata.com.',

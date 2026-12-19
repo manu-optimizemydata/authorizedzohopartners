@@ -21,13 +21,14 @@
     }
   }
 
-  const navMore = document.querySelector('.nav__more');
-  const navMoreBtn = document.getElementById('navMoreBtn');
+  const navMoreGroups = document.querySelectorAll('.nav__more');
 
   function closeMore() {
-    if (!navMore || !navMoreBtn) return;
-    navMore.classList.remove('is-open');
-    navMoreBtn.setAttribute('aria-expanded', 'false');
+    navMoreGroups.forEach(function (group) {
+      group.classList.remove('is-open');
+      const btn = group.querySelector('.nav__more-btn');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    });
   }
 
   function closeNav() {
@@ -77,14 +78,25 @@
     link.addEventListener('click', closeNav);
   });
 
-  if (navMore && navMoreBtn) {
-    navMoreBtn.addEventListener('click', function (event) {
+  navMoreGroups.forEach(function (group) {
+    const btn = group.querySelector('.nav__more-btn');
+    if (!btn) return;
+    btn.addEventListener('click', function (event) {
       event.stopPropagation();
-      const isOpen = navMore.classList.toggle('is-open');
-      navMoreBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      const willOpen = !group.classList.contains('is-open');
+      closeMore();
+      if (willOpen) {
+        group.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
     });
+  });
+  if (navMoreGroups.length) {
     document.addEventListener('click', function (event) {
-      if (!navMore.contains(event.target)) closeMore();
+      const inside = Array.prototype.some.call(navMoreGroups, function (group) {
+        return group.contains(event.target);
+      });
+      if (!inside) closeMore();
     });
     document.addEventListener('keydown', function (event) {
       if (event.key === 'Escape') closeMore();

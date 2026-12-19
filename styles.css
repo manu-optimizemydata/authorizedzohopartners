@@ -81,6 +81,13 @@
   .nav__more,.nav__more-list{display:contents}
   .nav__more-btn{display:none}
 }
+.nav__more--markets .nav__more-list{left:0;right:auto}
+@media (max-width:1100px){
+  .nav__more--markets{display:flex;flex-direction:column;align-items:stretch;width:100%}
+  .nav__more--markets .nav__more-btn{display:flex;width:100%;padding:14px 16px;font-size:16px;pointer-events:none}
+  .nav__more--markets .nav__more-btn::after{display:none}
+  .nav__more--markets .nav__more-list{display:flex;position:static;min-width:0;margin:0;padding:0 0 0 12px;border:0;border-radius:0;box-shadow:none;background:transparent}
+}
 @media (prefers-reduced-motion:reduce){
   .clients__track{animation:none;flex-wrap:wrap;width:100%;max-width:100%;justify-content:center;will-change:auto}
   .clients__list{flex-wrap:wrap;justify-content:center;gap:20px 24px;padding:0 12px}
@@ -134,3 +141,25 @@
 .industry-card__title a:hover{color:var(--green)}
 @font-face{font-family:'Inter';font-style:normal;font-weight:400 800;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/jetbrains-mono-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+.canada-hero__aside{margin-top:16px}
+.canada-hero__aside a{color:#fff;font-weight:600;text-decoration:underline}
+.canada-tabs{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 28px}
+.canada-tabs__tab{display:inline-flex;align-items:center;padding:10px 16px;border:1px solid var(--border);border-radius:999px;color:var(--dark);font-weight:600;text-decoration:none;background:var(--white)}
+.canada-tabs__tab:hover,.canada-tabs__tab:focus{border-color:var(--green);color:var(--green-dark)}
+.canada-who{margin-top:32px;padding:24px;border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--off-white)}
+.canada-who__title{font-size:20px;margin-bottom:12px}
+.canada-who__list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;padding-left:18px}
+.canada-who__note{margin-top:12px;color:var(--grey)}
+.canada-partners{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:0 0 28px;padding:0}
+.canada-partners li{padding:10px 16px;border:1px solid var(--border);border-radius:var(--radius);font-weight:600;background:var(--white)}
+.canada-placeholder{margin-top:28px;padding:16px 18px;border:1px dashed var(--orange);border-radius:var(--radius);background:var(--orange-light);color:var(--dark)}
+.canada-form-wrap{max-width:760px}
+.canada-form{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow-sm)}
+.canada-fieldset{border:0;padding:0;margin:0 0 16px}
+.canada-choice{display:flex;align-items:flex-start;gap:8px;margin:8px 0;font-size:15px}
+.canada-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+@media (max-width:700px){.canada-who__list{grid-template-columns:1fr}.canada-form{padding:20px}}
+.canada-page .btn--primary{color:var(--dark)}
+.canada-page .btn--primary:hover{color:var(--dark)}
+.canada-page .consultation-hero .btn--secondary{color:var(--white);border-color:var(--white)}
+.canada-page .consultation-hero .btn--secondary:hover{color:var(--dark);background:var(--white);border-color:var(--white)}
