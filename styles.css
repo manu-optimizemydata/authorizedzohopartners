@@ -153,6 +153,9 @@
 .canada-partners{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:0 0 28px;padding:0}
 .canada-partners li{padding:10px 16px;border:1px solid var(--border);border-radius:var(--radius);font-weight:600;background:var(--white)}
 .canada-placeholder{margin-top:28px;padding:16px 18px;border:1px dashed var(--orange);border-radius:var(--radius);background:var(--orange-light);color:var(--dark)}
+.canada-clients{margin-top:28px;color:var(--grey);font-size:15px;line-height:1.6}
+.canada-clients a,.canada-clients__name{color:var(--green-dark);font-weight:600}
+.canada-clients a:hover{color:var(--orange-text)}
 .canada-form-wrap{max-width:760px}
 .canada-form{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow-sm)}
 .canada-fieldset{border:0;padding:0;margin:0 0 16px}
