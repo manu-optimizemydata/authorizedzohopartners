@@ -169,3 +169,4 @@
 .canada-page .btn--primary:hover{color:var(--dark)}
 .canada-page .consultation-hero .btn--secondary{color:var(--white);border-color:var(--white)}
 .canada-page .consultation-hero .btn--secondary:hover{color:var(--dark);background:var(--white);border-color:var(--white)}
+.cs-hero__client-logo{display:block;height:56px;width:auto;max-width:100%;margin:0 auto 16px;object-fit:contain;background:#fff;border-radius:8px;padding:8px 12px}

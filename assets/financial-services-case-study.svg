@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-labelledby="financialTitle">
+  <title id="financialTitle">Financial services - debt recovery and accounts icon</title>
+  <circle cx="130" cy="130" r="130" fill="#E8F5EB"/>
+  <circle cx="130" cy="130" r="72" fill="#FFFFFF" stroke="#2BA745" stroke-width="4"/>
+  <circle cx="130" cy="130" r="46" fill="none" stroke="#E5E7EB" stroke-width="3"/>
+  <g stroke="#F39221" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="86" y="78" width="88" height="108" rx="8"/>
+    <line x1="104" y1="108" x2="156" y2="108"/>
+    <line x1="104" y1="130" x2="156" y2="130"/>
+    <line x1="104" y1="152" x2="138" y2="152"/>
+  </g>
+</svg>

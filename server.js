@@ -136,12 +136,20 @@ app.get('/case-study/food-beverage/multi-outlet-restaurant', (req, res) => {
   res.sendFile(path.join(__dirname, 'case-study', 'food-beverage', 'multi-outlet-restaurant.html'));
 });
 
+app.get('/case-study/financial-services', (req, res) => {
+  res.sendFile(path.join(__dirname, 'case-study', 'financial-services.html'));
+});
+
+app.get('/case-study/financial-services/payassured', (req, res) => {
+  res.sendFile(path.join(__dirname, 'case-study', 'financial-services', 'payassured.html'));
+});
+
 app.get('/case-study/event-management', (req, res) => {
-  res.sendFile(path.join(__dirname, 'case-study', 'event-management.html'));
+  res.redirect(301, '/case-study/financial-services');
 });
 
 app.get('/case-study/event-management/multi-day-conference', (req, res) => {
-  res.sendFile(path.join(__dirname, 'case-study', 'event-management', 'multi-day-conference.html'));
+  res.redirect(301, '/case-study/financial-services/payassured');
 });
 
 app.get('/case-study/ecommerce', (req, res) => {
