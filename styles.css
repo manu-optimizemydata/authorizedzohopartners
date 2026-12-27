@@ -170,3 +170,9 @@
 .canada-page .consultation-hero .btn--secondary{color:var(--white);border-color:var(--white)}
 .canada-page .consultation-hero .btn--secondary:hover{color:var(--dark);background:var(--white);border-color:var(--white)}
 .cs-hero__client-logo{display:block;height:56px;width:auto;max-width:100%;margin:0 auto 16px;object-fit:contain;background:#fff;border-radius:8px;padding:8px 12px}
+.cs-tablewrap{overflow-x:auto;margin-top:24px;border:1px solid var(--border);border-radius:16px;background:var(--white)}
+.cs-table{width:100%;border-collapse:collapse}
+@media (max-width:700px){.cs-table th,.cs-table td{padding:12px 10px;font-size:14px}}
+.cs-table th,.cs-table td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border);font-size:15px;line-height:1.5}
+.cs-table th{font-size:13px;letter-spacing:0.02em;color:var(--green-dark);background:var(--off-white)}
+.cs-table tr:last-child td{border-bottom:0}

@@ -23,12 +23,12 @@ Optimize My Data works with businesses across multiple industries, including EPC
   - [Zoho Books for textile businesses](https://www.optimizemydata.com/blog/zoho-books-for-textile-businesses): Stock, supplier costs, job work, and a cotton flow from kapas to invoice.
   - [Tally to Zoho Books](https://www.optimizemydata.com/blog/tally-to-zoho-books): Migration, GST configuration, invoicing, and training.
   - [Outgrown Excel or Tally](https://www.optimizemydata.com/blog/outgrown-excel-or-tally): Ten yes-or-no questions for manufacturers and how to read the score.
-- [Case Studies](https://www.optimizemydata.com/case-study): Index of Zoho implementation case studies by industry. The PayAssured study names the client. The other listed studies are illustrative.
+- [Case Studies](https://www.optimizemydata.com/case-study): Index of Zoho implementation case studies by industry. The PayAssured and Drydrnks studies name the client. The other listed studies are illustrative.
   - [Financial Services / PayAssured](https://www.optimizemydata.com/case-study/financial-services/payassured): PayAssured, a B2B debt recovery firm in India, connects quotations, invoices, commissions, and accounts on Zoho Books.
   - [EPC / Solar](https://www.optimizemydata.com/case-study/epc/solar)
   - [Travel & Tourism / Luxury Travel](https://www.optimizemydata.com/case-study/travel-tourism/luxury-travel)
   - [Automobile / Car Dealer](https://www.optimizemydata.com/case-study/automobile/car-dealer)
-  - [Food & Beverage / Multi-Outlet Restaurant](https://www.optimizemydata.com/case-study/food-beverage/multi-outlet-restaurant)
+  - [Zoho One Case study for Food and Beverage / Drydrnks](https://www.optimizemydata.com/case-study/food-beverage/drydrnks): Drydrnks, a Bangalore brand selling premium non-alcoholic beverages, runs stock, sales pipelines and accounts on Zoho Inventory, Zoho Bigin and Zoho Books.
 
 ## Contact
 

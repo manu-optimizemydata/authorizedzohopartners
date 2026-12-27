@@ -132,8 +132,12 @@ app.get('/case-study/food-beverage', (req, res) => {
   res.sendFile(path.join(__dirname, 'case-study', 'food-beverage.html'));
 });
 
+app.get('/case-study/food-beverage/drydrnks', (req, res) => {
+  res.sendFile(path.join(__dirname, 'case-study', 'food-beverage', 'drydrnks.html'));
+});
+
 app.get('/case-study/food-beverage/multi-outlet-restaurant', (req, res) => {
-  res.sendFile(path.join(__dirname, 'case-study', 'food-beverage', 'multi-outlet-restaurant.html'));
+  res.redirect(301, '/case-study/food-beverage/drydrnks');
 });
 
 app.get('/case-study/financial-services', (req, res) => {
