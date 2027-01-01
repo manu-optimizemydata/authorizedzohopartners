@@ -56,37 +56,37 @@
   </url>
   <url>
     <loc>https://www.optimizemydata.com/industries/manufacturing</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.optimizemydata.com/industries/healthcare</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.optimizemydata.com/industries/retail</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.optimizemydata.com/industries/education</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.optimizemydata.com/industries/professional-services</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.optimizemydata.com/industries/nonprofit</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://www.optimizemydata.com/case-study/epc/solar</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -116,7 +116,7 @@
   </url>
   <url>
     <loc>https://www.optimizemydata.com/case-study/travel-tourism/luxury-travel</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://www.optimizemydata.com/case-study/automobile/car-dealer</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -164,7 +164,7 @@
   </url>
   <url>
     <loc>https://www.optimizemydata.com/case-study/ecommerce/multi-channel-retail</loc>
-    <lastmod>2026-08-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -176,7 +176,7 @@
   </url>
   <url>
     <loc>https://www.optimizemydata.com/case-study/automotive-parts/parts-distributor</loc>
-    <lastmod>2026-08-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -188,7 +188,7 @@
   </url>
   <url>
     <loc>https://www.optimizemydata.com/case-study/real-estate/property-management</loc>
-    <lastmod>2026-08-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -200,13 +200,13 @@
   </url>
   <url>
     <loc>https://www.optimizemydata.com/case-study/logistics/multi-location-courier</loc>
-    <lastmod>2026-08-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.optimizemydata.com/custom-software-development</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -218,7 +218,7 @@
   </url>
   <url>
     <loc>https://www.optimizemydata.com/blog</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -251,5 +251,11 @@
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.optimizemydata.com/privacy</loc>
+    <lastmod>2026-06-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
