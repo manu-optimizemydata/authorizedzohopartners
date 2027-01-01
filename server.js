@@ -365,6 +365,9 @@ const legacyRedirects = {
   '/zoho-consulting-bangalore.html': '/zoho-consulting-bangalore',
   '/projects/dynamic-e-commerce-platform': '/case-study/ecommerce',
   '/services/case-studies': '/case-study',
+  '/services': '/#services',
+  '/policy': '/privacy',
+  '/content-marketing-essentials-for-growing-your-brand': '/blog',
   '/index.html': '/',
 };
 
